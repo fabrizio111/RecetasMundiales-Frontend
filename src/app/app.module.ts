@@ -4,6 +4,7 @@ import { BrowserModule, provideClientHydration } from '@angular/platform-browser
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { CulturaModule } from './cultura/cultura.module';
+import { HttpClientModule } from '@angular/common/http';
 
 @NgModule({
   declarations: [
@@ -12,7 +13,8 @@ import { CulturaModule } from './cultura/cultura.module';
   imports: [
     BrowserModule,
     AppRoutingModule,
-    CulturaModule
+    CulturaModule,
+    HttpClientModule
   ],
   providers: [
     provideClientHydration()
