@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { Cultura } from '../cultura';
+import { CulturaService } from '../cultura.service';
 
 @Component({
   selector: 'app-cultura-list',
@@ -9,9 +10,16 @@ import { Cultura } from '../cultura';
 export class CulturaListComponent implements OnInit {
 
   culturas: Array<Cultura> = [];
-  constructor() { }
+  constructor(private culturaService: CulturaService) { }
+
+  getCulturas(): void {
+    this.culturaService.getCulturas().subscribe((culturas) => {
+      this.culturas = culturas;
+    });
+  }
 
   ngOnInit() {
+    this.getCulturas();
   }
 
 }
