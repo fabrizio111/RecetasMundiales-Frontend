@@ -7,11 +7,18 @@ import {
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { CulturaModule } from './cultura/cultura.module';
+import { IngredienteModule } from './ingrediente/ingrediente.module';
 import { HttpClientModule } from '@angular/common/http';
 
 @NgModule({
   declarations: [AppComponent],
-  imports: [BrowserModule, AppRoutingModule, CulturaModule, HttpClientModule],
+  imports: [
+    BrowserModule,
+    AppRoutingModule,
+    CulturaModule,
+    IngredienteModule,
+    HttpClientModule,
+  ],
   providers: [provideClientHydration()],
   bootstrap: [AppComponent],
 })
