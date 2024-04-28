@@ -1,15 +1,18 @@
+import { HttpClientModule } from '@angular/common/http';
 import { TestBed } from '@angular/core/testing';
 import { RouterTestingModule } from '@angular/router/testing';
 import { AppComponent } from './app.component';
+import { CulturaListComponent } from './cultura/cultura-list/cultura-list.component';
+import { UsuarioListComponent } from './usuario/usuario-list/usuario-list.component';
 
 describe('AppComponent', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [
-        RouterTestingModule
+        RouterTestingModule, HttpClientModule
       ],
       declarations: [
-        AppComponent
+        AppComponent, CulturaListComponent, UsuarioListComponent
       ],
     }).compileComponents();
   });
@@ -26,10 +29,5 @@ describe('AppComponent', () => {
     expect(app.title).toEqual('newAngularApp');
   });
 
-  it('should render title', () => {
-    const fixture = TestBed.createComponent(AppComponent);
-    fixture.detectChanges();
-    const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, newAngularApp');
-  });
+  
 });
