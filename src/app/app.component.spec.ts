@@ -3,15 +3,16 @@ import { TestBed } from '@angular/core/testing';
 import { RouterTestingModule } from '@angular/router/testing';
 import { AppComponent } from './app.component';
 import { CulturaListComponent } from './cultura/cultura-list/cultura-list.component';
+import { IngredienteListComponent } from './ingrediente/ingrediente-list/ingrediente-list.component';
 
 describe('AppComponent', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [
-        RouterTestingModule, HttpClientModule
-      ],
+      imports: [RouterTestingModule, HttpClientModule],
       declarations: [
-        AppComponent, CulturaListComponent
+        AppComponent,
+        CulturaListComponent,
+        IngredienteListComponent,
       ],
     }).compileComponents();
   });
@@ -27,6 +28,4 @@ describe('AppComponent', () => {
     const app = fixture.componentInstance;
     expect(app.title).toEqual('newAngularApp');
   });
-
-  
 });
