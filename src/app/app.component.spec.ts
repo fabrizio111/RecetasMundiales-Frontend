@@ -3,7 +3,9 @@ import { TestBed } from '@angular/core/testing';
 import { RouterTestingModule } from '@angular/router/testing';
 import { AppComponent } from './app.component';
 import { CulturaListComponent } from './cultura/cultura-list/cultura-list.component';
+import { UsuarioListComponent } from './usuario/usuario-list/usuario-list.component';
 import { IngredienteListComponent } from './ingrediente/ingrediente-list/ingrediente-list.component';
+
 
 describe('AppComponent', () => {
   beforeEach(async () => {
@@ -12,7 +14,8 @@ describe('AppComponent', () => {
       declarations: [
         AppComponent,
         CulturaListComponent,
-        IngredienteListComponent,
+        UsuarioListComponent,
+        IngredienteListComponent
       ],
     }).compileComponents();
   });
