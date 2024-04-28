@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { Ingrediente } from '../ingrediente';
+import { IngredienteService } from '../ingrediente.service';
 
 @Component({
   selector: 'app-ingrediente-list',
@@ -9,7 +10,15 @@ import { Ingrediente } from '../ingrediente';
 export class IngredienteListComponent implements OnInit {
   ingredientes: Array<Ingrediente> = [];
 
-  constructor() {}
+  constructor(private ingredienteService: IngredienteService) {}
 
-  ngOnInit() {}
+  getIngredientes(): void {
+    this.ingredienteService.getIngredientes().subscribe((ingredientes) => {
+      this.ingredientes = ingredientes;
+    });
+  }
+
+  ngOnInit(): void {
+    this.getIngredientes();
+  }
 }
