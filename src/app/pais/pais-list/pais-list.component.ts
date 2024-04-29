@@ -18,7 +18,7 @@ export class PaisListComponent implements OnInit {
     });
   }
 
-  ngOnInit() {
+  ngOnInit(): void {
     this.getPaises();
   }
 

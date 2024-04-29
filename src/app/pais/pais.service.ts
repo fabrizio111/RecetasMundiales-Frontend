@@ -8,7 +8,7 @@ import { Pais } from './pais';
   providedIn: 'root'
 })
 export class PaisService {
-  private apiUrl = environment.baseUrl + 'courses.json';
+  private apiUrl = environment.baseUrl + 'paises';
 
   constructor(private http: HttpClient) { }
 
