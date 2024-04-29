@@ -5,7 +5,7 @@ import { AppComponent } from './app.component';
 import { CulturaListComponent } from './cultura/cultura-list/cultura-list.component';
 import { UsuarioListComponent } from './usuario/usuario-list/usuario-list.component';
 import { IngredienteListComponent } from './ingrediente/ingrediente-list/ingrediente-list.component';
-
+import { RecetaListComponent } from './receta/receta-list/receta-list.component';
 
 describe('AppComponent', () => {
   beforeEach(async () => {
@@ -15,7 +15,8 @@ describe('AppComponent', () => {
         AppComponent,
         CulturaListComponent,
         UsuarioListComponent,
-        IngredienteListComponent
+        IngredienteListComponent,
+        RecetaListComponent
       ],
     }).compileComponents();
   });
