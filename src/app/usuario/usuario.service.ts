@@ -2,7 +2,7 @@ import { HttpClient } from '@angular/common/http';
 import { Injectable } from '@angular/core';
 import { environment } from '../../environments/environment.development';
 import { Observable } from 'rxjs';
-import { Usuario } from './usuario';
+import { UsuarioDetail } from './usuarioDetail';
 
 @Injectable({
   providedIn: 'root'
@@ -13,8 +13,8 @@ export class UsuarioService {
 
   constructor(private http: HttpClient) { }
 
-  getUsuarios(): Observable<Usuario[]> {
-    return this.http.get<Usuario[]>(this.apiUrl);
+  getUsuarios(): Observable<UsuarioDetail[]> {
+    return this.http.get<UsuarioDetail[]>(this.apiUrl);
   }
 
 }

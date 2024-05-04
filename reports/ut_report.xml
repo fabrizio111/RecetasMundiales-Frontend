@@ -1,0 +1,54 @@
+<testExecutions version="1">
+  <file path="src/app/cultura/cultura.service.spec.ts">
+    <testCase name="Service: Cultura should ..." duration="20"/>
+  </file>
+  <file path="src/app/ingrediente/ingrediente.service.spec.ts">
+    <testCase name="Service: Ingrediente should ..." duration="4"/>
+  </file>
+  <file path="src/app/usuario/usuario-list/usuario-list.component.spec.ts">
+    <testCase name="UsuarioListComponent should have 10 &lt;div.col.mb-2> elements" duration="108"/>
+    <testCase name="UsuarioListComponent should create" duration="13"/>
+    <testCase name="UsuarioListComponent should have 10 &lt;card.p-2> elements" duration="13"/>
+    <testCase name="UsuarioListComponent should have 10 &lt;img> elements" duration="10"/>
+    <testCase name="UsuarioListComponent should have 10 &lt;div.card-body> elements" duration="10"/>
+    <testCase name="UsuarioListComponent should have the corresponding src to the usuario image and alt to the usuario login" duration="15"/>
+    <testCase name="UsuarioListComponent should have h5 tag with the usuario.login" duration="12"/>
+    <testCase name="UsuarioListComponent should have 9 &lt;div.col.mb-2> elements and the deleted usuario should not exist" duration="12"/>
+  </file>
+  <file path="src/app/cultura/cultura-list/cultura-list.component.spec.ts">
+    <testCase name="CulturaListComponent should have p tag with the cultura.descripcion" duration="23"/>
+    <testCase name="CulturaListComponent should create" duration="8"/>
+    <testCase name="CulturaListComponent should have 9 &lt;div.col.mb-2> elements and the deleted cultura should not exist" duration="10"/>
+    <testCase name="CulturaListComponent should have 10 &lt;div.col.mb-2> elements" duration="8"/>
+    <testCase name="CulturaListComponent should have 10 &lt;card.p-2> elements" duration="6"/>
+    <testCase name="CulturaListComponent should have 10 &lt;img> elements" duration="8"/>
+    <testCase name="CulturaListComponent should have the corresponding src to the cultura image and alt to the cultura name" duration="7"/>
+    <testCase name="CulturaListComponent should have 10 &lt;div.card-body> elements" duration="6"/>
+    <testCase name="CulturaListComponent should have h5 tag with the cultura.nombre" duration="6"/>
+  </file>
+  <file path="src/app/ingrediente/ingrediente-list/ingrediente-list.component.spec.ts">
+    <testCase name="IngredienteListComponent should have h5 tag with the ingrediente.nombre" duration="15"/>
+    <testCase name="IngredienteListComponent should have 9 &lt;div.col.mb-2> elements and the deleted ingrediente should not exist" duration="7"/>
+    <testCase name="IngredienteListComponent should have 10 &lt;div.col.mb-2> elements" duration="9"/>
+    <testCase name="IngredienteListComponent should create" duration="7"/>
+    <testCase name="IngredienteListComponent should have 10 &lt;div.card-body> elements" duration="6"/>
+    <testCase name="IngredienteListComponent should have 10 &lt;card.p-2> elements" duration="7"/>
+    <testCase name="IngredienteListComponent should have 10 &lt;img> elements" duration="7"/>
+    <testCase name="IngredienteListComponent should have the corresponding src to the ingrediente image and alt to the ingrediente name" duration="6"/>
+  </file>
+  <file path="src/app/usuario/usuario.service.spec.ts">
+    <testCase name="Service: Usuario should ..." duration="3"/>
+  </file>
+  <file path="src/app/app.component.spec.ts">
+    <testCase name="AppComponent should create the app" duration="10"/>
+    <testCase name="AppComponent should have as title 'newAngularApp'" duration="7"/>
+  </file>
+  <file path="src/app/usuario/usuario-detail/usuario-detail.component.spec.ts">
+    <testCase name="UsuarioDetailComponent should have a p.h3.p-3 element with usuarioDetail.login" duration="15"/>
+    <testCase name="UsuarioDetailComponent should have an img element with alt= bookDetail.login" duration="4"/>
+    <testCase name="UsuarioDetailComponent should have an img element with src= usuarioDetail.image" duration="6"/>
+    <testCase name="UsuarioDetailComponent should have one dd tag for component.usuarioDetail.bio" duration="5"/>
+    <testCase name="UsuarioDetailComponent should have 3 &lt;dd> elements" duration="4"/>
+    <testCase name="UsuarioDetailComponent should have one dd tag for component.usuarioDetail.nacionalidad" duration="6"/>
+  </file>
+</testExecutions>

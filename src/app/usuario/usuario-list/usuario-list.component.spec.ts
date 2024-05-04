@@ -5,7 +5,7 @@ import { faker } from '@faker-js/faker';
 
 import { UsuarioListComponent } from './usuario-list.component';
 import { HttpClientModule } from '@angular/common/http';
-import { Usuario } from '../usuario';
+import { UsuarioDetail } from '../usuarioDetail';
 import { UsuarioService } from '../usuario.service';
 
 describe('UsuarioListComponent', () => {
@@ -27,12 +27,13 @@ describe('UsuarioListComponent', () => {
    component = fixture.componentInstance;
 
    for(let i = 0; i < 10; i++) {
-     const usuario = new Usuario(
+     const usuario = new UsuarioDetail(
        faker.number.int(),
        faker.lorem.sentence(),
        faker.image.url(),
        faker.lorem.sentence(),
        faker.lorem.sentence(),
+       []
        
      );
      component.usuarios.push(usuario);
