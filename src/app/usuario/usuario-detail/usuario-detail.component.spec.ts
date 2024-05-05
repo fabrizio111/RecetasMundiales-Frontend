@@ -8,6 +8,8 @@ import { faker } from '@faker-js/faker';
 import { UsuarioDetail } from '../usuarioDetail';
 import { Receta } from '../../receta/receta';
 import { Cultura } from '../../cultura/cultura';
+import { Ingrediente } from '../../ingrediente/ingrediente';
+import { Foto } from '../../receta/foto';
 
 describe('UsuarioDetailComponent', () => {
   let component: UsuarioDetailComponent;
@@ -26,6 +28,16 @@ describe('UsuarioDetailComponent', () => {
     fixture = TestBed.createComponent(UsuarioDetailComponent);
     component = fixture.componentInstance;
 
+
+    component.usuarioDetail = new UsuarioDetail(
+      faker.number.int(),
+      faker.lorem.sentence(),
+      faker.image.url(),
+      faker.lorem.sentence(),
+      faker.lorem.sentence(),
+      []  
+    );
+
     const culturas: Cultura[] = [];
     for (let i = 0; i < 3; i++) {
       const cultura = new Cultura (
@@ -37,9 +49,24 @@ describe('UsuarioDetailComponent', () => {
       culturas.push(cultura);
     }
 
+    const ingredientes: Ingrediente[] = [];
+    for (let i = 0; i < 3; i++) {
+      const ingrediente = new Ingrediente (
+        faker.number.int(),
+        faker.lorem.sentence(),
+        faker.image.url()
+      );
+      ingredientes.push(ingrediente);
+    }
 
-    
 
+    const fotos: Foto[] = [];
+    for (let i = 0; i < 3; i++) {
+      const foto = new Foto (
+        faker.image.url()
+      );
+      fotos.push(foto);
+    }
 
     const recetas: Receta[] = [];
     for (let i = 0; i < 3; i++) {
@@ -50,7 +77,10 @@ describe('UsuarioDetailComponent', () => {
         faker.lorem.sentence(),
         faker.lorem.sentence(),
         faker.number.int(), 
-        culturas
+        component.usuarioDetail,
+        culturas,
+        ingredientes,
+        fotos
       );
       recetas.push(receta);
     }
