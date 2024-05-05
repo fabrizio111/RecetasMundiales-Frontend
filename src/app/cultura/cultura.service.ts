@@ -2,7 +2,7 @@ import { Injectable } from '@angular/core';
 import { HttpClient} from '@angular/common/http';
 import { environment } from '../../environments/environment.development';
 import { Observable } from 'rxjs';
-import { Cultura } from './cultura';
+import { CulturaDetail } from './cultura-detail';
 
 
 @Injectable({
@@ -13,8 +13,8 @@ export class CulturaService {
 
 constructor(private http: HttpClient) { }
 
-getCulturas(): Observable<Cultura[]> {
-  return this.http.get<Cultura[]>(this.apiUrl);
+getCulturas(): Observable<CulturaDetail[]> {
+  return this.http.get<CulturaDetail[]>(this.apiUrl);
 }
 
 }
