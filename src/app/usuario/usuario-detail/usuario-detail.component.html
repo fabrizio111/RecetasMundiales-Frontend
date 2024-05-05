@@ -1,0 +1,28 @@
+<div class="container-fluid">
+  <p class="h3 p-3">{{ usuarioDetail.login }}</p>
+  <div class="row">
+    <div class="col-2">
+      <div class="thumb">
+        <img
+          class="img-fluid"
+          src="{{ usuarioDetail.urlFotoPerfil }}"
+          alt="{{ usuarioDetail.login }}"
+        />
+      </div>
+    </div>
+    <div class="col">
+      <dl>
+        <dt>Recetas</dt>
+        <dd *ngFor="let receta of usuarioDetail.recetas" class="caption">
+        {{ receta.nombre }}
+        </dd>
+        <dt>Bio</dt>
+        <dd>{{ usuarioDetail.bio }}</dd>
+        <hr />
+        <dt>Nacionalidad</dt>
+        <dd>{{ usuarioDetail.nacionalidad }}</dd>
+        <hr />
+      </dl>
+    </div>
+  </div>
+</div>

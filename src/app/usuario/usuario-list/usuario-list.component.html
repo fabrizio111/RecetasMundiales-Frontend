@@ -1,3 +1,11 @@
+<div *ngIf="selected">
+  <app-usuario-detail [usuarioDetail]="selectedUsuario"></app-usuario-detail>
+ </div>
+ 
+ 
+ <hr />
+
+
 <div class="container-fluid">
   <div class="row">
     <div class="col mb-2" *ngFor="let usuario of usuarios">
@@ -6,6 +14,7 @@
           class="card-img-top"
           src="{{ usuario.urlFotoPerfil }}"
           alt="{{ usuario.login }}"
+          (click)="onSelected(usuario)"
         />
         <div class="card-body">
           <h5 class="card-title">{{ usuario.login }}</h5>

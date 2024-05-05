@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import { Usuario } from '../usuario';
+import { UsuarioDetail } from '../usuarioDetail';
 import { UsuarioService } from '../usuario.service';
 
 @Component({
@@ -9,9 +9,15 @@ import { UsuarioService } from '../usuario.service';
 })
 export class UsuarioListComponent implements OnInit {
 
- usuarios: Array<Usuario> = [];
+ usuarios: Array<UsuarioDetail> = [];
+ selected: Boolean = false;
+ selectedUsuario!: UsuarioDetail;
 
  constructor(private usuarioService: UsuarioService) { }
+
+  ngOnInit() {
+    this.getUsuarios();
+  }
 
  getUsuarios(): void {
    this.usuarioService.getUsuarios().subscribe((usuarios) => {
@@ -19,8 +25,11 @@ export class UsuarioListComponent implements OnInit {
    });
  }
 
- ngOnInit() {
-   this.getUsuarios();
- }
+ onSelected(usuario: UsuarioDetail): void {
+  this.selected = true;
+  this.selectedUsuario = usuario;
+}
+
+ 
 
 }
