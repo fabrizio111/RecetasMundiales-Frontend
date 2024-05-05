@@ -1,0 +1,28 @@
+<div class="container-fluid">
+  <p class="h3 p-3">{{ culturaDetail.nombre }}</p>
+  <div class="row">
+    <div class="col-2">
+      <div class="thumb">
+        <img
+          class="img-fluid"
+          src="{{ culturaDetail.urlFoto }}"
+          alt="{{ culturaDetail.nombre }}"
+        />
+      </div>
+    </div>
+    <div class="col">
+      <dl>
+        <dt>Descripcion</dt>
+        <dd>{{ culturaDetail.descripcion }}</dd>
+        <hr />
+        <dt>Recetas</dt>
+        <dd class="caption" *ngFor="let receta of culturaDetail.recetas">
+        {{ receta.nombre }}</dd>
+        <hr />
+        <dt>Paises</dt>
+        <dd class="caption2" *ngFor="let pais of culturaDetail.paises">
+        {{ pais.nombre }}</dd>
+      </dl>
+    </div>
+  </div>
+ </div>

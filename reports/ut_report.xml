@@ -1,59 +1,82 @@
 <testExecutions version="1">
-  <file path="src/app/ingrediente/ingrediente-list/ingrediente-list.component.spec.ts">
-    <testCase name="IngredienteListComponent should have the corresponding src to the ingrediente image and alt to the ingrediente name" duration="82"/>
-    <testCase name="IngredienteListComponent should have 10 &lt;card.p-2> elements" duration="11"/>
-    <testCase name="IngredienteListComponent should have 10 &lt;div.col.mb-2> elements" duration="14"/>
-    <testCase name="IngredienteListComponent should have h5 tag with the ingrediente.nombre" duration="6"/>
-    <testCase name="IngredienteListComponent should create" duration="10"/>
-    <testCase name="IngredienteListComponent should have 10 &lt;div.card-body> elements" duration="4"/>
-    <testCase name="IngredienteListComponent should have 10 &lt;img> elements" duration="7"/>
-    <testCase name="IngredienteListComponent should have 9 &lt;div.col.mb-2> elements and the deleted ingrediente should not exist" duration="7"/>
-  </file>
-  <file path="src/app/pais/pais.service.spec.ts">
-    <testCase name="Service: Pais should ..." duration="2"/>
-  </file>
-  <file path="src/app/cultura/cultura-list/cultura-list.component.spec.ts">
-    <testCase name="CulturaListComponent should have 10 &lt;div.col.mb-2> elements" duration="15"/>
-    <testCase name="CulturaListComponent should have 9 &lt;div.col.mb-2> elements and the deleted cultura should not exist" duration="9"/>
-    <testCase name="CulturaListComponent should have the corresponding src to the cultura image and alt to the cultura name" duration="4"/>
-    <testCase name="CulturaListComponent should have 10 &lt;div.card-body> elements" duration="7"/>
-    <testCase name="CulturaListComponent should have h5 tag with the cultura.nombre" duration="5"/>
-    <testCase name="CulturaListComponent should have p tag with the cultura.descripcion" duration="7"/>
-    <testCase name="CulturaListComponent should have 10 &lt;card.p-2> elements" duration="4"/>
-    <testCase name="CulturaListComponent should create" duration="4"/>
-    <testCase name="CulturaListComponent should have 10 &lt;img> elements" duration="5"/>
-  </file>
-  <file path="src/app/pais/pais-list/pais-list.component.spec.ts">
-    <testCase name="PaisListComponent should have 10 &lt;div.card-body> elements" duration="15"/>
-    <testCase name="PaisListComponent should create" duration="7"/>
-    <testCase name="PaisListComponent should have 10 &lt;card.p-2> elements" duration="3"/>
-    <testCase name="PaisListComponent should have 10 &lt;div.col.mb-2> elements" duration="3"/>
-    <testCase name="PaisListComponent should have the corresponding src to the country image and alt to the country name" duration="7"/>
-    <testCase name="PaisListComponent should have 9 &lt;div.col.mb-2> elements and the deleted country should not exist" duration="7"/>
-    <testCase name="PaisListComponent should have 10 &lt;img> elements" duration="4"/>
-    <testCase name="PaisListComponent should have h5 tag with the pais.nombre" duration="3"/>
-  </file>
-  <file path="src/app/app.component.spec.ts">
-    <testCase name="AppComponent should create the app" duration="11"/>
-    <testCase name="AppComponent should have as title 'newAngularApp'" duration="6"/>
-  </file>
-  <file path="src/app/usuario/usuario-list/usuario-list.component.spec.ts">
-    <testCase name="UsuarioListComponent should have 10 &lt;div.card-body> elements" duration="5"/>
-    <testCase name="UsuarioListComponent should have 10 &lt;img> elements" duration="7"/>
-    <testCase name="UsuarioListComponent should have h5 tag with the usuario.login" duration="6"/>
-    <testCase name="UsuarioListComponent should have the corresponding src to the usuario image and alt to the usuario login" duration="8"/>
-    <testCase name="UsuarioListComponent should have 9 &lt;div.col.mb-2> elements and the deleted usuario should not exist" duration="5"/>
-    <testCase name="UsuarioListComponent should have 10 &lt;div.col.mb-2> elements" duration="6"/>
-    <testCase name="UsuarioListComponent should create" duration="4"/>
-    <testCase name="UsuarioListComponent should have 10 &lt;card.p-2> elements" duration="5"/>
-  </file>
-  <file path="src/app/usuario/usuario.service.spec.ts">
-    <testCase name="Service: Usuario should ..." duration="3"/>
+  <file path="src/app/receta/receta.service.spec.ts">
+    <testCase name="Service: Receta should ..." duration="27"/>
   </file>
   <file path="src/app/cultura/cultura.service.spec.ts">
-    <testCase name="Service: Cultura should ..." duration="3"/>
+    <testCase name="Service: Cultura should ..." duration="6"/>
+  </file>
+  <file path="src/app/receta/receta-list/receta-list.component.spec.ts">
+    <testCase name="RecetaListComponent should have h5 tag with the receta.nombre" duration="123"/>
+    <testCase name="RecetaListComponent should have the corresponding src to the receta image and alt to the receta name" duration="15"/>
+    <testCase name="RecetaListComponent should create" duration="11"/>
+    <testCase name="RecetaListComponent should have 10 &lt;div.card-body> elements" duration="11"/>
+    <testCase name="RecetaListComponent should have p tag with the receta.usuario.login and the receta.calificacionPromedio" duration="13"/>
+    <testCase name="RecetaListComponent should have 10 &lt;img> elements" duration="13"/>
+    <testCase name="RecetaListComponent should have 9 &lt;div.col.mb-2> elements and the deleted receta should not exist" duration="13"/>
+    <testCase name="RecetaListComponent should have 10 &lt;div.col.mb-2> elements" duration="9"/>
+    <testCase name="RecetaListComponent should have 10 &lt;card.p-2> elements" duration="12"/>
+  </file>
+  <file path="src/app/usuario/usuario.service.spec.ts">
+    <testCase name="Service: Usuario should ..." duration="5"/>
+  </file>
+  <file path="src/app/pais/pais-list/pais-list.component.spec.ts">
+    <testCase name="PaisListComponent should have 10 &lt;card.p-2> elements" duration="22"/>
+    <testCase name="PaisListComponent should have 9 &lt;div.col.mb-2> elements and the deleted country should not exist" duration="10"/>
+    <testCase name="PaisListComponent should have 10 &lt;div.col.mb-2> elements" duration="8"/>
+    <testCase name="PaisListComponent should create" duration="7"/>
+    <testCase name="PaisListComponent should have 10 &lt;img> elements" duration="18"/>
+    <testCase name="PaisListComponent should have 10 &lt;div.card-body> elements" duration="7"/>
+    <testCase name="PaisListComponent should have the corresponding src to the country image and alt to the country name" duration="7"/>
+    <testCase name="PaisListComponent should have h5 tag with the pais.nombre" duration="8"/>
   </file>
   <file path="src/app/ingrediente/ingrediente.service.spec.ts">
-    <testCase name="Service: Ingrediente should ..." duration="1"/>
+    <testCase name="Service: Ingrediente should ..." duration="5"/>
+  </file>
+  <file path="src/app/pais/pais.service.spec.ts">
+    <testCase name="Service: Pais should ..." duration="3"/>
+  </file>
+  <file path="src/app/app.component.spec.ts">
+    <testCase name="AppComponent should create the app" duration="65"/>
+    <testCase name="AppComponent should have as title 'newAngularApp'" duration="7"/>
+  </file>
+  <file path="src/app/usuario/usuario-list/usuario-list.component.spec.ts">
+    <testCase name="UsuarioListComponent should have 10 &lt;card.p-2> elements" duration="7"/>
+    <testCase name="UsuarioListComponent should create" duration="7"/>
+    <testCase name="UsuarioListComponent should have the corresponding src to the usuario image and alt to the usuario login" duration="8"/>
+    <testCase name="UsuarioListComponent should have 10 &lt;div.col.mb-2> elements" duration="9"/>
+    <testCase name="UsuarioListComponent should have 10 &lt;img> elements" duration="7"/>
+    <testCase name="UsuarioListComponent should have 10 &lt;div.card-body> elements" duration="9"/>
+    <testCase name="UsuarioListComponent should have 9 &lt;div.col.mb-2> elements and the deleted usuario should not exist" duration="9"/>
+    <testCase name="UsuarioListComponent should have h5 tag with the usuario.login" duration="8"/>
+  </file>
+  <file path="src/app/cultura/cultura-list/cultura-list.component.spec.ts">
+    <testCase name="CulturaListComponent should have 9 &lt;div.col.mb-2> elements and the deleted cultura should not exist" duration="14"/>
+    <testCase name="CulturaListComponent should have p tag with the cultura.descripcion" duration="9"/>
+    <testCase name="CulturaListComponent should have h5 tag with the cultura.nombre" duration="9"/>
+    <testCase name="CulturaListComponent should have 10 &lt;div.col.mb-2> elements" duration="10"/>
+    <testCase name="CulturaListComponent should create" duration="7"/>
+    <testCase name="CulturaListComponent should have 10 &lt;img> elements" duration="9"/>
+    <testCase name="CulturaListComponent should have 10 &lt;card.p-2> elements" duration="9"/>
+    <testCase name="CulturaListComponent should have the corresponding src to the cultura image and alt to the cultura name" duration="8"/>
+    <testCase name="CulturaListComponent should have 10 &lt;div.card-body> elements" duration="8"/>
+  </file>
+  <file path="src/app/ingrediente/ingrediente-list/ingrediente-list.component.spec.ts">
+    <testCase name="IngredienteListComponent should create" duration="8"/>
+    <testCase name="IngredienteListComponent should have 10 &lt;card.p-2> elements" duration="8"/>
+    <testCase name="IngredienteListComponent should have 10 &lt;div.col.mb-2> elements" duration="7"/>
+    <testCase name="IngredienteListComponent should have 9 &lt;div.col.mb-2> elements and the deleted ingrediente should not exist" duration="8"/>
+    <testCase name="IngredienteListComponent should have 10 &lt;div.card-body> elements" duration="7"/>
+    <testCase name="IngredienteListComponent should have 10 &lt;img> elements" duration="7"/>
+    <testCase name="IngredienteListComponent should have h5 tag with the ingrediente.nombre" duration="8"/>
+    <testCase name="IngredienteListComponent should have the corresponding src to the ingrediente image and alt to the ingrediente name" duration="10"/>
+  </file>
+  <file path="src/app/cultura/cultura-detail/cultura-detail.component.spec.ts">
+    <testCase name="CulturaDetailComponent should have 3 &lt;dd> elements" duration="20"/>
+    <testCase name="CulturaDetailComponent should have an img element with alt= culturaDetail.nombre" duration="6"/>
+    <testCase name="CulturaDetailComponent should have an img element with src= culturaDetail.urlFoto" duration="6"/>
+    <testCase name="CulturaDetailComponent should have one dd tag for component.culturaDetail.descripcion" duration="7"/>
+    <testCase name="CulturaDetailComponent should have 3 &lt;dd> elements" duration="7"/>
+    <testCase name="CulturaDetailComponent should create" duration="6"/>
+    <testCase name="CulturaDetailComponent should have a p.h3.p-3 element with culturaDetail.name" duration="5"/>
   </file>
 </testExecutions>

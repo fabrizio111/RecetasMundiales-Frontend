@@ -9,6 +9,7 @@ import { CulturaListComponent } from './cultura-list.component';
 import { HttpClientModule } from '@angular/common/http';
 import { Cultura } from '../cultura';
 import { CulturaService } from '../cultura.service';
+import { CulturaDetail } from '../cultura-detail';
 
 describe('CulturaListComponent', () => {
   let component: CulturaListComponent;
@@ -28,11 +29,13 @@ describe('CulturaListComponent', () => {
     fixture = TestBed.createComponent(CulturaListComponent);
     component = fixture.componentInstance;
     for(let i = 0; i < 10; i++) {
-      const cultura = new Cultura(
+      const cultura = new CulturaDetail(
         faker.number.int(),
         faker.lorem.sentence(),
         faker.lorem.sentence(),
-        faker.lorem.sentence()
+        faker.image.url(),
+        [],
+        []
       );
       component.culturas.push(cultura);
     }
