@@ -7,7 +7,7 @@ import { faker } from '@faker-js/faker';
 import { IngredienteListComponent } from './ingrediente-list.component';
 import { HttpClientModule } from '@angular/common/http';
 import { IngredienteService } from '../ingrediente.service';
-import { Ingrediente } from '../ingrediente';
+import { IngredienteDetail } from '../ingrediente-detail';
 
 describe('IngredienteListComponent', () => {
   let component: IngredienteListComponent;
@@ -26,10 +26,11 @@ describe('IngredienteListComponent', () => {
     fixture = TestBed.createComponent(IngredienteListComponent);
     component = fixture.componentInstance;
     for (let i = 0; i < 10; i++) {
-      const ingrediente = new Ingrediente(
+      const ingrediente = new IngredienteDetail(
         faker.number.int(),
         faker.lorem.sentence(),
-        faker.image.url()
+        faker.image.url(),
+        []
       );
       component.ingredientes.push(ingrediente);
     }
