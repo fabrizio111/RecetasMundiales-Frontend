@@ -11,6 +11,7 @@ import { CulturaModule } from './cultura/cultura.module';
 import { UsuarioModule } from './usuario/usuario.module';
 import { RecetaModule } from './receta/receta.module';
 import { IngredienteModule } from './ingrediente/ingrediente.module';
+import { PaisModule } from './pais/pais.module';
 
 
 @NgModule({
@@ -22,7 +23,8 @@ import { IngredienteModule } from './ingrediente/ingrediente.module';
     CulturaModule,
     UsuarioModule,
     IngredienteModule,
-    RecetaModule
+    RecetaModule,
+    PaisModule
   ],
   providers: [provideClientHydration()],
   bootstrap: [AppComponent],
