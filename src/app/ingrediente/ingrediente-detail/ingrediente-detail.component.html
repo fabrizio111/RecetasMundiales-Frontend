@@ -1,3 +1,23 @@
-<p>
-  ingrediente-detail works!
-</p>
+<div class="container-fluid">
+  <p class="h3 p-3">{{ ingredienteDetail.nombre }}</p>
+  <div class="row">
+    <div class="col-2">
+      <div class="thumb">
+        <img
+          class="img-fluid"
+          src="{{ ingredienteDetail.urlFoto }}"
+          alt="{{ ingredienteDetail.nombre }}"
+        />
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <dl>
+      <dt>Recetas</dt>
+      <dd class="caption" *ngFor="let receta of ingredienteDetail.recetas">
+        {{ receta.nombre }}
+      </dd>
+      <hr />
+    </dl>
+  </div>
+</div>

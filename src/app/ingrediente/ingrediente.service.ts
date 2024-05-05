@@ -3,6 +3,7 @@ import { Injectable } from '@angular/core';
 import { environment } from '../../environments/environment.development';
 import { Observable } from 'rxjs';
 import { Ingrediente } from './ingrediente';
+import { IngredienteDetail } from './ingrediente-detail';
 
 @Injectable({
   providedIn: 'root',
@@ -12,7 +13,7 @@ export class IngredienteService {
 
   constructor(private http: HttpClient) {}
 
-  getIngredientes(): Observable<Ingrediente[]> {
-    return this.http.get<Ingrediente[]>(this.apiUrl);
+  getIngredientes(): Observable<IngredienteDetail[]> {
+    return this.http.get<IngredienteDetail[]>(this.apiUrl);
   }
 }

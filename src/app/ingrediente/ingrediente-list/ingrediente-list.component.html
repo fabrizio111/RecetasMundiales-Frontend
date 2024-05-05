@@ -1,3 +1,9 @@
+<div *ngIf="selected">
+  <app-ingrediente-detail
+    [ingredienteDetail]="selectedIngrediente"
+  ></app-ingrediente-detail>
+</div>
+
 <div class="container-fluid">
   <div class="row">
     <div class="col mb-2" *ngFor="let ingrediente of ingredientes">
@@ -6,6 +12,7 @@
           class="card-img-top"
           src="{{ ingrediente.urlFoto }}"
           alt="{{ ingrediente.nombre }}"
+          (click)="onSelected(ingrediente)"
         />
         <div class="card-body">
           <h5 class="card-title">{{ ingrediente.nombre }}</h5>
