@@ -8,6 +8,7 @@ import { PaisListComponent } from './pais-list.component';
 import { HttpClientModule } from '@angular/common/http';
 import { Pais } from '../pais';
 import { PaisService } from '../pais.service';
+import { PaisDetail } from '../pais-detail';
 
 describe('PaisListComponent', () => {
   let component: PaisListComponent;
@@ -27,10 +28,11 @@ describe('PaisListComponent', () => {
     fixture = TestBed.createComponent(PaisListComponent);
     component = fixture.componentInstance;
     for(let i = 0; i < 10; i++) {
-      const pais = new Pais(
+      const pais = new PaisDetail(
         faker.number.int(),
         faker.lorem.sentence(),
-        faker.image.url()
+        faker.image.url(),
+        []
       );
       component.paises.push(pais);
     }
@@ -59,7 +61,7 @@ describe('PaisListComponent', () => {
     expect(debug.queryAll(By.css('div.card-body'))).toHaveSize(10);
   });
  
-  it('should have the corresponding src to the country image and alt to the country name', () => {
+  it('should have the corresponding src to the country image and alt to the count*ry name', () => {
     debug.queryAll(By.css('img')).forEach((img, i)=>{
       expect(img.attributes['src']).toEqual(
         component.paises[i].urlFoto);
