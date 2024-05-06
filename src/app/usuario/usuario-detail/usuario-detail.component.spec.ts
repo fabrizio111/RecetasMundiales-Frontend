@@ -1,15 +1,15 @@
 /* tslint:disable:no-unused-variable */
+import { DebugElement } from '@angular/core';
 import { async, ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
-import { DebugElement } from '@angular/core';
 
-import { UsuarioDetailComponent } from './usuario-detail.component';
 import { faker } from '@faker-js/faker';
-import { UsuarioDetail } from '../usuarioDetail';
-import { Receta } from '../../receta/receta';
 import { Cultura } from '../../cultura/cultura';
 import { Ingrediente } from '../../ingrediente/ingrediente';
 import { Foto } from '../../receta/foto';
+import { RecetaDetail } from '../../receta/recetaDetail';
+import { UsuarioDetail } from '../usuarioDetail';
+import { UsuarioDetailComponent } from './usuario-detail.component';
 
 describe('UsuarioDetailComponent', () => {
   let component: UsuarioDetailComponent;
@@ -35,7 +35,7 @@ describe('UsuarioDetailComponent', () => {
       faker.image.url(),
       faker.lorem.sentence(),
       faker.lorem.sentence(),
-      []  
+      []
     );
 
     const culturas: Cultura[] = [];
@@ -68,19 +68,20 @@ describe('UsuarioDetailComponent', () => {
       fotos.push(foto);
     }
 
-    const recetas: Receta[] = [];
+    const recetas: RecetaDetail[] = [];
     for (let i = 0; i < 3; i++) {
-      const receta = new Receta (
+      const receta = new RecetaDetail (
         faker.number.int(),
         faker.lorem.sentence(),
         faker.lorem.sentence(),
         faker.lorem.sentence(),
         faker.lorem.sentence(),
-        faker.number.int(), 
+        faker.number.int(),
         component.usuarioDetail,
         culturas,
         ingredientes,
-        fotos
+        fotos,
+        []
       );
       recetas.push(receta);
     }

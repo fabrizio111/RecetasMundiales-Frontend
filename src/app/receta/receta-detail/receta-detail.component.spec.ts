@@ -1,18 +1,17 @@
 /* tslint:disable:no-unused-variable */
+import { DebugElement } from '@angular/core';
 import { async, ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
-import { DebugElement } from '@angular/core';
 
-import { RecetaDetailComponent } from './receta-detail.component';
 import { faker } from '@faker-js/faker';
-import { Receta } from '../receta';
+import { RecetaDetailComponent } from './receta-detail.component';
 
-import { HttpClientModule } from '@angular/common/http';
 import { Cultura } from '../../cultura/cultura';
-import { Usuario } from '../../usuario/usuario';
-import { Foto } from '../foto';
-import { RecetaService } from '../receta.service';
 import { Ingrediente } from '../../ingrediente/ingrediente';
+import { Usuario } from '../../usuario/usuario';
+import { Comentario } from '../comentario';
+import { Foto } from '../foto';
+import { RecetaDetail } from '../recetaDetail';
 
 describe('RecetaDetailComponent', () => {
   let component: RecetaDetailComponent;
@@ -68,21 +67,35 @@ describe('RecetaDetailComponent', () => {
   fotos.push(foto);
   }
 
-   for(let i = 0; i < 10; i++) {
-     const receta = new Receta(
-       faker.number.int(),
-        faker.lorem.sentence(),
-        faker.lorem.sentence(),
-        faker.lorem.sentence(),
-        faker.internet.url(),
-        faker.number.float(),
-        usuario,
-        culturas,
-        ingredientes,
-        fotos
-     );
-     component.recetaDetail = receta;
-   }
+  const receta = new RecetaDetail(
+    faker.number.int(),
+      faker.lorem.sentence(),
+      faker.lorem.sentence(),
+      faker.lorem.sentence(),
+      faker.internet.url(),
+      faker.number.float(),
+      usuario,
+      culturas,
+      ingredientes,
+      fotos,
+      []
+    );
+
+  const comentarios: Comentario[] = [];
+  for(let i = 0; i < 3; i++) {
+    const comentario = new Comentario(
+      faker.number.int(),
+      faker.lorem.sentence(),
+      faker.date.past(),
+      faker.number.float(),
+      usuario,
+      receta
+    );
+  comentarios.push(comentario);
+  }
+
+  receta.comentarios = comentarios;
+  component.recetaDetail = receta;
 
    fixture.detectChanges();
    debug = fixture.debugElement;
@@ -138,6 +151,10 @@ it('should display the preparation process with aria-label', () => {
   const pElement = fixture.debugElement.query(By.css('p[aria-label="proceso"]'));
 
   expect(pElement.nativeElement.textContent.trim()).toEqual(component.recetaDetail.procesoPreparacion);
+});
+
+it('should have 3 <div.col-md-12.col-lg-10.col-xl-8> elements', () => {
+  expect(debug.queryAll(By.css('div.col-md-12.col-lg-10.col-xl-8'))).toHaveSize(3)
 });
 
 });

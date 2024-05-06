@@ -79,4 +79,22 @@
       <p aria-label="proceso">{{ recetaDetail.procesoPreparacion }}</p>
     </div>
   </div>
+
+  <div class="row d-flex justify-content-center">
+    <p class="h1 p-3">Comentarios</p>
+    <div
+      class="col-md-12 col-lg-10 col-xl-8"
+      *ngFor="let comentario of recetaDetail.comentarios"
+    >
+      <div class="card mb-3" style="width: 15 rem; height: 33 rem">
+        <div class="card-body">
+          <h6 class="text-primary fw-bold mb-0">
+            {{ comentario.usuario }}
+            <span class="text-body ms-2">{{ comentario.contenido }}</span>
+          </h6>
+          <p class="mb-0">{{ comentario.fechaPublicacion }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
 </div>

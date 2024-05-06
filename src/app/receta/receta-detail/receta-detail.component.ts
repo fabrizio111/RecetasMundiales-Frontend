@@ -1,5 +1,5 @@
-import { Component, Input, OnInit} from '@angular/core';
-import { Receta } from '../receta';
+import { Component, Input, OnInit } from '@angular/core';
+import { RecetaDetail } from '../recetaDetail';
 
 @Component({
   selector: 'app-receta-detail',
@@ -7,7 +7,7 @@ import { Receta } from '../receta';
   styleUrls: ['./receta-detail.component.css']
 })
 export class RecetaDetailComponent implements OnInit {
-  @Input() recetaDetail!: Receta;
+  @Input() recetaDetail!: RecetaDetail;
 
   constructor() { }
 

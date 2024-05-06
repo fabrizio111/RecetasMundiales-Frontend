@@ -6,12 +6,12 @@ import { faker } from '@faker-js/faker';
 
 import { HttpClientModule } from '@angular/common/http';
 import { Cultura } from '../../cultura/cultura';
+import { Ingrediente } from '../../ingrediente/ingrediente';
 import { Usuario } from '../../usuario/usuario';
 import { Foto } from '../foto';
-import { Receta } from '../receta';
 import { RecetaService } from '../receta.service';
+import { RecetaDetail } from '../recetaDetail';
 import { RecetaListComponent } from './receta-list.component';
-import { Ingrediente } from '../../ingrediente/ingrediente';
 
 describe('RecetaListComponent', () => {
  let component: RecetaListComponent;
@@ -57,7 +57,7 @@ describe('RecetaListComponent', () => {
   );
 
    for(let i = 0; i < 10; i++) {
-     const receta = new Receta(
+     const receta = new RecetaDetail(
        faker.number.int(),
         faker.lorem.sentence(),
         faker.lorem.sentence(),
@@ -67,7 +67,8 @@ describe('RecetaListComponent', () => {
         usuario,
         [cultura],
         [ingrediente],
-        [foto]
+        [foto],
+        []
      );
      component.recetas.push(receta);
    }

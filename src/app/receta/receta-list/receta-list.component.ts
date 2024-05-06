@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
-import { Receta } from '../receta';
 import { RecetaService } from '../receta.service';
+import { RecetaDetail } from '../recetaDetail';
 
 @Component({
   selector: 'app-receta-list',
@@ -8,8 +8,8 @@ import { RecetaService } from '../receta.service';
   styleUrls: ['./receta-list.component.css']
 })
 export class RecetaListComponent implements OnInit {
-  recetas: Array<Receta> = [];
-  selectedReceta!: Receta;
+  recetas: Array<RecetaDetail> = [];
+  selectedReceta!: RecetaDetail;
   selected = false;
 
   constructor(private recetaService: RecetaService) { }
@@ -20,7 +20,7 @@ export class RecetaListComponent implements OnInit {
     });
   }
 
-  onSelected(receta: Receta): void {
+  onSelected(receta: RecetaDetail): void {
     this.selected = true;
     this.selectedReceta = receta;
   }
