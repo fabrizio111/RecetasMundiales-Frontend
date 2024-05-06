@@ -1,13 +1,12 @@
 /* tslint:disable:no-unused-variable */
+import { DebugElement } from '@angular/core';
 import { async, ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
-import { DebugElement } from '@angular/core';
 
-import { PaisDetailComponent } from './pais-detail.component';
 import { faker } from '@faker-js/faker';
 import { Cultura } from '../../cultura/cultura';
-import { Usuario } from '../../usuario/usuario';
 import { PaisDetail } from '../pais-detail';
+import { PaisDetailComponent } from './pais-detail.component';
 
 describe('PaisDetailComponent', () => {
   let component: PaisDetailComponent;
