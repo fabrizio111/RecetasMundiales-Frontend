@@ -1,13 +1,13 @@
 /* tslint:disable:no-unused-variable */
+import { DebugElement } from '@angular/core';
 import { async, ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
-import { DebugElement } from '@angular/core';
 
-import { IngredienteDetailComponent } from './ingrediente-detail.component';
-import { Receta } from '../../receta/receta';
 import { faker } from '@faker-js/faker';
+import { RecetaDetail } from '../../receta/recetaDetail';
 import { Usuario } from '../../usuario/usuario';
 import { IngredienteDetail } from '../ingrediente-detail';
+import { IngredienteDetailComponent } from './ingrediente-detail.component';
 
 describe('IngredienteDetailComponent', () => {
   let component: IngredienteDetailComponent;
@@ -25,7 +25,7 @@ describe('IngredienteDetailComponent', () => {
     fixture = TestBed.createComponent(IngredienteDetailComponent);
     component = fixture.componentInstance;
 
-    const recetas: Receta[] = [];
+    const recetas: RecetaDetail[] = [];
     const usuario = new Usuario(
       faker.number.int(),
       faker.lorem.sentence(),
@@ -34,7 +34,7 @@ describe('IngredienteDetailComponent', () => {
       faker.lorem.word()
     );
     for (let i = 0; i < 3; i++) {
-      const receta = new Receta(
+      const receta = new RecetaDetail(
         faker.number.int(),
         faker.lorem.sentence(),
         faker.lorem.paragraph(),
@@ -42,6 +42,7 @@ describe('IngredienteDetailComponent', () => {
         faker.image.url(),
         faker.number.int(),
         usuario,
+        [],
         [],
         [],
         []

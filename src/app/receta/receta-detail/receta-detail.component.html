@@ -1,0 +1,100 @@
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-6">
+      <div class="thumb">
+        <p class="h1 p-3">{{ recetaDetail.nombre }}</p>
+        <div class="row align-items-center">
+          <div class="col-auto">
+            <div
+              class="rounded-circle overflow-hidden d-inline-block border border-dark mb-3"
+              style="width: 40px; height: 40px"
+            >
+              <img
+                src="{{ recetaDetail.usuario.urlFotoPerfil }}"
+                class="img-fluid"
+                alt="Sin foto de perfil"
+              />
+            </div>
+          </div>
+          <div class="col">
+            <p class="h3 p-3">{{ recetaDetail.usuario.login }}</p>
+          </div>
+        </div>
+        <p class="h3 p-3 text-left">{{ recetaDetail.calificacionPromedio }}</p>
+        <div class="row">
+          <div
+            class="col text-center"
+            *ngFor="let cultura of recetaDetail.culturas"
+          >
+            <div
+              class="rounded-circle overflow-hidden d-inline-block border border-dark mb-3"
+              style="width: 50px; height: 50px"
+            >
+              <img
+                src="{{ cultura.urlFoto }}"
+                class="img-fluid"
+                alt="Imágen no disponible"
+              />
+            </div>
+            <div>{{ cultura.nombre }}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-6">
+      <div
+        class="embed-responsive embed-responsive-16by9"
+        style="width: 100%; height: 100%"
+      >
+        <video
+          class="embed-responsive-item"
+          controls
+          style="width: 100%; height: 100%"
+        >
+          <source src="{{ recetaDetail.urlVideo }}" type="video/mp4" />
+        </video>
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-6">
+      <dt>Ingredientes</dt>
+      <dd class="caption" *ngFor="let ingrediente of recetaDetail.ingredientes">
+        {{ ingrediente.nombre }}
+      </dd>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col">
+      <dt>Proceso de Preparación</dt>
+      <div class="text-center mb-3">
+        <img
+          src="{{ recetaDetail.fotos[0].url }}"
+          class="img-fluid"
+          alt="Imágen no disponible"
+        />
+      </div>
+      <p aria-label="proceso">{{ recetaDetail.procesoPreparacion }}</p>
+    </div>
+  </div>
+
+  <div class="row d-flex justify-content-center">
+    <p class="h1 p-3">Comentarios</p>
+    <div
+      class="col-md-12 col-lg-10 col-xl-8"
+      *ngFor="let comentario of recetaDetail.comentarios"
+    >
+      <div class="card mb-3" style="width: 15 rem; height: 33 rem">
+        <div class="card-body">
+          <h6 class="text-primary fw-bold mb-0">
+            {{ comentario.usuario }}
+            <span class="text-body ms-2">{{ comentario.contenido }}</span>
+          </h6>
+          <p class="mb-0">{{ comentario.fechaPublicacion }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
