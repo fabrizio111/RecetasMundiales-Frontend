@@ -59,7 +59,7 @@
 
   <div class="row">
     <div class="col-6">
-      <dt>Ingredientes</dt>
+      <dl><dt>Ingredientes</dt></dl>
       <dd class="caption" *ngFor="let ingrediente of recetaDetail.ingredientes">
         {{ ingrediente.nombre }}
       </dd>
@@ -68,7 +68,7 @@
 
   <div class="row">
     <div class="col">
-      <dt>Proceso de Preparación</dt>
+      <dl><dt>Proceso de Preparación</dt></dl>
       <div class="text-center mb-3">
         <img
           src="{{ recetaDetail.fotos[0].url }}"
