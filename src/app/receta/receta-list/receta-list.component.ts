@@ -9,6 +9,8 @@ import { RecetaService } from '../receta.service';
 })
 export class RecetaListComponent implements OnInit {
   recetas: Array<Receta> = [];
+  selectedReceta!: Receta;
+  selected = false;
 
   constructor(private recetaService: RecetaService) { }
 
@@ -16,6 +18,11 @@ export class RecetaListComponent implements OnInit {
     this.recetaService.getRecetas().subscribe((recetas) => {
       this.recetas = recetas;
     });
+  }
+
+  onSelected(receta: Receta): void {
+    this.selected = true;
+    this.selectedReceta = receta;
   }
 
   ngOnInit() {
