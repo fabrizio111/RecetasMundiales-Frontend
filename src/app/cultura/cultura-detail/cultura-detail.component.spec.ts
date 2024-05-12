@@ -9,6 +9,9 @@ import { RecetaDetail } from '../../receta/recetaDetail';
 import { Usuario } from '../../usuario/usuario';
 import { CulturaDetail } from '../cultura-detail';
 import { CulturaDetailComponent } from './cultura-detail.component';
+import { HttpClientModule } from '@angular/common/http';
+import { RouterTestingModule } from '@angular/router/testing';
+import { CulturaService } from '../cultura.service';
 
 describe('CulturaDetailComponent', () => {
   let component: CulturaDetailComponent;
@@ -17,8 +20,9 @@ describe('CulturaDetailComponent', () => {
 
   beforeEach(async(() => {
     TestBed.configureTestingModule({
-      imports: [],
-      declarations: [ CulturaDetailComponent ]
+      imports: [HttpClientModule, RouterTestingModule],
+      declarations: [ CulturaDetailComponent ],
+      providers: [CulturaService]
     })
     .compileComponents();
   }));
