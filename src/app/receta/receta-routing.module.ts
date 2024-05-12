@@ -3,7 +3,6 @@ import { Routes, RouterModule } from '@angular/router';
 import { RecetaListComponent } from './receta-list/receta-list.component';
 import { RecetaDetailComponent} from './receta-detail/receta-detail.component';
 
-
 const routes: Routes = [
     {
      path: 'list',
@@ -14,8 +13,6 @@ const routes: Routes = [
      component: RecetaDetailComponent
    },
 ];
-
-
 
 
 @NgModule({
