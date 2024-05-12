@@ -15,4 +15,8 @@ export class IngredienteService {
   getIngredientes(): Observable<IngredienteDetail[]> {
     return this.http.get<IngredienteDetail[]>(this.apiUrl);
   }
+
+  getIngrediente(id: string): Observable<IngredienteDetail> {
+    return this.http.get<IngredienteDetail>(this.apiUrl + '/' + id);
+  }
 }
