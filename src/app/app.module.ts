@@ -29,7 +29,7 @@ import { UsuarioRoutingModule } from './usuario/usuario-routing.module';
     RecetaModule,
     PaisModule,
     RecetaRoutingModule,
-    CulturaRoutingModule
+    CulturaRoutingModule,
     IngredienteRoutingModule,
     UsuarioRoutingModule
   ],
