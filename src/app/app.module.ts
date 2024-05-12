@@ -17,6 +17,7 @@ import { CulturaRoutingModule } from './cultura/cultura-routing.module';
 import { IngredienteRoutingModule } from './ingrediente/ingrediente-routing.module';
 import { UsuarioRoutingModule } from './usuario/usuario-routing.module';
 
+
 @NgModule({
   declarations: [AppComponent],
   imports: [
