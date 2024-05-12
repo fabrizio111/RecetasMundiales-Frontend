@@ -7,8 +7,15 @@ const routes: Routes = [
     loadChildren: () =>
       import('./ingrediente/ingrediente.module').then(
         (m) => m.IngredienteModule
-      ),
-  },
+      )
+        },
+  {
+     path: 'usuario',
+    loadChildren: () =>
+      import('./usuario/usuario.module').then(
+        (m) => m.UsuarioModule
+      )
+        }
 ];
 
 @NgModule({

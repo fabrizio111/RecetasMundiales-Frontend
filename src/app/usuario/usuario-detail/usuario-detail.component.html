@@ -14,7 +14,7 @@
       <dl>
         <dt>Recetas</dt>
         <dd *ngFor="let receta of usuarioDetail.recetas" class="caption">
-        {{ receta.nombre }}
+          <a routerLink="/recetas/{{ receta.id }}">{{ receta.nombre }}</a>
         </dd>
         <dt>Bio</dt>
         <dd>{{ usuarioDetail.bio }}</dd>
