@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { UsuarioDetail } from '../usuarioDetail';
+import { Usuario } from '../usuario';
 import { UsuarioService } from '../usuario.service';
 
 @Component({

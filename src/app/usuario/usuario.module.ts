@@ -11,7 +11,8 @@ import { UsuarioRoutingModule } from './usuario-routing.module';
     RouterModule, 
     UsuarioRoutingModule
   ],
+  declarations: [UsuarioListComponent, UsuarioDetailComponent],
   exports: [UsuarioListComponent],
-  declarations: [UsuarioListComponent, UsuarioDetailComponent]
+  
  })
  export class UsuarioModule { }
