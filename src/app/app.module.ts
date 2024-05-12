@@ -13,6 +13,7 @@ import { RecetaModule } from './receta/receta.module';
 import { IngredienteModule } from './ingrediente/ingrediente.module';
 import { PaisModule } from './pais/pais.module';
 import { IngredienteRoutingModule } from './ingrediente/ingrediente-routing.module';
+import { RecetaRoutingModule } from './receta/receta-routing.module';
 
 @NgModule({
   declarations: [AppComponent],
@@ -25,7 +26,8 @@ import { IngredienteRoutingModule } from './ingrediente/ingrediente-routing.modu
     IngredienteModule,
     RecetaModule,
     PaisModule,
-    IngredienteRoutingModule,
+    RecetaRoutingModule,
+    IngredienteRoutingModule
   ],
   providers: [provideClientHydration()],
   bootstrap: [AppComponent],
