@@ -10,6 +10,8 @@ import { Foto } from '../../receta/foto';
 import { RecetaDetail } from '../../receta/recetaDetail';
 import { UsuarioDetail } from '../usuarioDetail';
 import { UsuarioDetailComponent } from './usuario-detail.component';
+import { HttpClientModule } from '@angular/common/http';
+import { RouterTestingModule } from '@angular/router/testing';
 
 describe('UsuarioDetailComponent', () => {
   let component: UsuarioDetailComponent;
@@ -18,7 +20,7 @@ describe('UsuarioDetailComponent', () => {
 
   beforeEach(async(() => {
     TestBed.configureTestingModule({
-      imports: [],
+      imports: [HttpClientModule, RouterTestingModule],
       declarations: [ UsuarioDetailComponent ],
     })
     .compileComponents();
@@ -35,6 +37,7 @@ describe('UsuarioDetailComponent', () => {
       faker.image.url(),
       faker.lorem.sentence(),
       faker.lorem.sentence(),
+      [],
       []
     );
 
@@ -93,7 +96,8 @@ describe('UsuarioDetailComponent', () => {
       faker.image.url(),
       faker.lorem.sentence(),
       faker.lorem.sentence(),
-      recetas
+      recetas,
+      []
     );
 
     fixture.detectChanges();
