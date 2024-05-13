@@ -10,10 +10,14 @@ import { RecetaDetail } from './recetaDetail';
 export class RecetaService {
   private apiUrl: string = environment.baseUrl + 'recetas';
 
-constructor(private http: HttpClient) { }
+  constructor(private http: HttpClient) { }
 
-getRecetas(): Observable<RecetaDetail[]> {
-  return this.http.get<RecetaDetail[]>(this.apiUrl);
-}
+  getRecetas(): Observable<RecetaDetail[]> {
+    return this.http.get<RecetaDetail[]>(this.apiUrl);
+  }
+
+  getReceta(id: string): Observable<RecetaDetail> {
+    return this.http.get<RecetaDetail>(this.apiUrl + "/" + id);
+  }
 
 }

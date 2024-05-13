@@ -12,6 +12,8 @@ import { Usuario } from '../../usuario/usuario';
 import { Comentario } from '../comentario';
 import { Foto } from '../foto';
 import { RecetaDetail } from '../recetaDetail';
+import { RouterTestingModule } from '@angular/router/testing';
+import { HttpClientModule } from '@angular/common/http';
 
 describe('RecetaDetailComponent', () => {
   let component: RecetaDetailComponent;
@@ -20,7 +22,7 @@ describe('RecetaDetailComponent', () => {
 
   beforeEach(async(() => {
     TestBed.configureTestingModule({
-      imports: [],
+      imports: [HttpClientModule, RouterTestingModule],
       declarations: [ RecetaDetailComponent ],
     })
     .compileComponents();

@@ -7,6 +7,7 @@ import { UsuarioListComponent } from './usuario-list.component';
 import { HttpClientModule } from '@angular/common/http';
 import { UsuarioDetail } from '../usuarioDetail';
 import { UsuarioService } from '../usuario.service';
+import { RouterTestingModule } from '@angular/router/testing';
 
 describe('UsuarioListComponent', () => {
  let component: UsuarioListComponent;
@@ -15,7 +16,7 @@ describe('UsuarioListComponent', () => {
 
  beforeEach(async(() => {
    TestBed.configureTestingModule({
-     imports: [HttpClientModule],
+     imports: [HttpClientModule, RouterTestingModule],
      declarations: [ UsuarioListComponent ],
      providers: [ UsuarioService ]
    })
@@ -33,7 +34,8 @@ describe('UsuarioListComponent', () => {
        faker.image.url(),
        faker.lorem.sentence(),
        faker.lorem.sentence(),
-       []
+       [],
+        []
        
      );
      component.usuarios.push(usuario);

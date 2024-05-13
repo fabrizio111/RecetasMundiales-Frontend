@@ -17,4 +17,8 @@ getCulturas(): Observable<CulturaDetail[]> {
   return this.http.get<CulturaDetail[]>(this.apiUrl);
 }
 
+getCultura(id:string): Observable<CulturaDetail> {
+  return this.http.get<CulturaDetail>(this.apiUrl + "/" + id);
+}
+
 }
