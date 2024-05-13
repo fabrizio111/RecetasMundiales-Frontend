@@ -6,8 +6,10 @@ import { DebugElement } from '@angular/core';
 import { PaisDetailComponent } from './pais-detail.component';
 import { faker } from '@faker-js/faker';
 import { Cultura } from '../../cultura/cultura';
-import { Usuario } from '../../usuario/usuario';
 import { PaisDetail } from '../pais-detail';
+import { HttpClientModule } from '@angular/common/http';
+import { RouterTestingModule } from '@angular/router/testing';
+import { PaisService } from '../pais.service';
 
 describe('PaisDetailComponent', () => {
   let component: PaisDetailComponent;
@@ -16,7 +18,9 @@ describe('PaisDetailComponent', () => {
 
   beforeEach(async(() => {
     TestBed.configureTestingModule({
-      declarations: [ PaisDetailComponent ]
+      imports: [HttpClientModule, RouterTestingModule],
+      declarations: [ PaisDetailComponent ],
+      providers: [ PaisService ]
     })
     .compileComponents();
   }));
