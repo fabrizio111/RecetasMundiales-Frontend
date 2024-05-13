@@ -8,6 +8,7 @@ import { IngredienteListComponent } from './ingrediente-list.component';
 import { HttpClientModule } from '@angular/common/http';
 import { IngredienteService } from '../ingrediente.service';
 import { IngredienteDetail } from '../ingrediente-detail';
+import { RouterTestingModule } from '@angular/router/testing';
 
 describe('IngredienteListComponent', () => {
   let component: IngredienteListComponent;
@@ -16,7 +17,7 @@ describe('IngredienteListComponent', () => {
 
   beforeEach(async(() => {
     TestBed.configureTestingModule({
-      imports: [HttpClientModule],
+      imports: [HttpClientModule, RouterTestingModule],
       declarations: [IngredienteListComponent],
       providers: [IngredienteService],
     }).compileComponents();

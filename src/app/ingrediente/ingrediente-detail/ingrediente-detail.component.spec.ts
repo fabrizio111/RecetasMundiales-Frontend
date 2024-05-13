@@ -8,6 +8,8 @@ import { RecetaDetail } from '../../receta/recetaDetail';
 import { Usuario } from '../../usuario/usuario';
 import { IngredienteDetail } from '../ingrediente-detail';
 import { IngredienteDetailComponent } from './ingrediente-detail.component';
+import { RouterTestingModule } from '@angular/router/testing';
+import { HttpClientModule } from '@angular/common/http';
 
 describe('IngredienteDetailComponent', () => {
   let component: IngredienteDetailComponent;
@@ -16,7 +18,7 @@ describe('IngredienteDetailComponent', () => {
 
   beforeEach(async(() => {
     TestBed.configureTestingModule({
-      imports: [],
+      imports: [HttpClientModule, RouterTestingModule],
       declarations: [IngredienteDetailComponent],
     }).compileComponents();
   }));

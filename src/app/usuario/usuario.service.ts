@@ -17,4 +17,8 @@ export class UsuarioService {
     return this.http.get<UsuarioDetail[]>(this.apiUrl);
   }
 
+  getUsuario(id: string): Observable<UsuarioDetail> {
+    return this.http.get<UsuarioDetail>(this.apiUrl + "/" + id);
+  }
+
 }
