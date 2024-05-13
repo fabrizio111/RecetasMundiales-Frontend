@@ -7,6 +7,7 @@ const routes: Routes = [
   {path: '', component: RecetaListComponent},
   {path: 'recetas', loadChildren: () => import ('./receta/receta.module').then(m=> m.RecetaModule)},
   {path: 'culturas', loadChildren: () => import ('./cultura/cultura.module').then(m=> m.CulturaModule)},
+  {path: 'paises', loadChildren: () => import('./pais/pais.module').then(m => m.PaisModule)},
 
   {
     path: 'ingredientes',
@@ -22,6 +23,7 @@ const routes: Routes = [
         (m) => m.UsuarioModule
       )
    }
+
 ];
 
 @NgModule({
