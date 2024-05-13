@@ -15,7 +15,7 @@
         <hr />
         <dt>Culturas</dt>
         <dd class="caption" *ngFor="let cultura of paisDetail.culturas">
-        {{ cultura.nombre }}</dd>
+          <a routerLink="/culturas/{{ cultura.id }}">{{ cultura.nombre }}</a></dd>
       </dl>
     </div>
   </div>
