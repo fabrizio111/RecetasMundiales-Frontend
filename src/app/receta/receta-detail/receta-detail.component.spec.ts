@@ -124,7 +124,7 @@ it('should display the user login', () => {
 });
 
 it('should display the average rating', () => {
-  const pElement = fixture.debugElement.query(By.css('p.h3.text-left'));
+  const pElement = fixture.debugElement.query(By.css('p.h4.text-left'));
   expect(pElement.nativeElement.textContent).toContain(component.recetaDetail.calificacionPromedio);
 });
 
