@@ -17,12 +17,14 @@
         <hr />
         <dt>Recetas</dt>
         <dd class="caption" *ngFor="let receta of culturaDetail.recetas">
-        {{ receta.nombre }}</dd>
+          {{ receta.nombre }}
+        </dd>
         <hr />
         <dt>Paises</dt>
         <dd class="caption2" *ngFor="let pais of culturaDetail.paises">
-          <a routerLink="/paises/{{ pais.id }}">{{ pais.nombre }}</a></dd>
+          <a routerLink="/paises/{{ pais.id }}">{{ pais.nombre }}</a>
+        </dd>
       </dl>
     </div>
   </div>
- </div>
+</div>
