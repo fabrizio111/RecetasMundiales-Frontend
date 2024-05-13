@@ -43,8 +43,8 @@ describe('IngredienteListComponent', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should have 10 <div.col.mb-2> elements', () => {
-    expect(debug.queryAll(By.css('div.col.mb-2'))).toHaveSize(10);
+  it('should have 10 <div.col-4.mb-2> elements', () => {
+    expect(debug.queryAll(By.css('div.col-4.mb-2'))).toHaveSize(10);
   });
 
   it('should have 10 <card.p-2> elements', () => {
@@ -75,12 +75,12 @@ describe('IngredienteListComponent', () => {
     });
   });
 
-  it('should have 9 <div.col.mb-2> elements and the deleted ingrediente should not exist', () => {
+  it('should have 9 <div.col-4.mb-2> elements and the deleted ingrediente should not exist', () => {
     const book = component.ingredientes.pop()!;
     fixture.detectChanges();
-    expect(debug.queryAll(By.css('div.col.mb-2'))).toHaveSize(9);
+    expect(debug.queryAll(By.css('div.col-4.mb-2'))).toHaveSize(9);
 
-    debug.queryAll(By.css('div.col.mb-2')).forEach((selector, i) => {
+    debug.queryAll(By.css('div.col-4.mb-2')).forEach((selector, i) => {
       expect(selector.nativeElement.textContent).not.toContain(book.nombre);
     });
   });
