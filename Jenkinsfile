@@ -23,7 +23,7 @@ pipeline {
                    sh '''
                       CYPRESS_INSTALL_BINARY=0 npm install
                       npm i -s
-                      npm i typescript@5.4.2
+                      npm i typescript@3.2.1
                       ng build
                    '''
                 }
