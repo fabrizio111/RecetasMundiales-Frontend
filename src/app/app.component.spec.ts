@@ -7,7 +7,7 @@ import { UsuarioListComponent } from './usuario/usuario-list/usuario-list.compon
 import { IngredienteListComponent } from './ingrediente/ingrediente-list/ingrediente-list.component';
 import { PaisListComponent } from './pais/pais-list/pais-list.component';
 import { RecetaListComponent } from './receta/receta-list/receta-list.component';
-
+import { YoutubeComponent } from './youtube/youtube.component';
 
 describe('AppComponent', () => {
   beforeEach(async () => {
@@ -19,7 +19,8 @@ describe('AppComponent', () => {
         UsuarioListComponent,
         IngredienteListComponent,
         PaisListComponent,
-        RecetaListComponent
+        RecetaListComponent,
+        YoutubeComponent,
       ],
     }).compileComponents();
   });

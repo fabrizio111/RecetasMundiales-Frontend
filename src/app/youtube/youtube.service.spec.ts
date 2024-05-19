@@ -2,11 +2,13 @@
 
 import { TestBed, async, inject } from '@angular/core/testing';
 import { YoutubeService } from './youtube.service';
+import { HttpClientTestingModule } from '@angular/common/http/testing';
 
 describe('Service: Youtube', () => {
   beforeEach(() => {
     TestBed.configureTestingModule({
-      providers: [YoutubeService]
+      imports: [HttpClientTestingModule],
+      providers: [YoutubeService],
     });
   });
 
