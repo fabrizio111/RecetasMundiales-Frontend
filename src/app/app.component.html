@@ -2,61 +2,71 @@
 <!-- Navigation bar -->
 
 <nav
- class="navbar navbar-expand-lg navbar-dark"
- style="background-color: #5376b2"
+  class="navbar navbar-expand-lg navbar-dark"
+  style="background-color: #4a90e2"
 >
- <div class="container-fluid">
-   <a class="navbar-brand" href="#">Recetas Mundiales</a>
-   <button
-     class="navbar-toggler"
-     type="button"
-     data-bs-toggle="collapse"
-     data-bs-target="#navbarNav"
-     aria-controls="navbarNav"
-     aria-expanded="false"
-     aria-label="Toggle navigation"
-   >
-     <span class="navbar-toggler-icon"></span>
-   </button>
-   <div class="collapse navbar-collapse" id="navbarNav">
-     <ul class="navbar-nav">
-       <li class="nav-item">
-         <a
-           class="nav-link active"
-           aria-current="page"
-           routerLink="/recetas/list"
-           >Recetas</a
-         >
-       </li>
-       <li class="nav-item">
-         <a class="nav-link active" routerLink="/culturas/list">Culturas</a>
-       </li>
-       <li class="nav-item">
-         <a class="nav-link active" routerLink="/ingredientes/list">Ingredientes</a>
-       </li>
-       <li class="nav-item">
-        <a class="nav-link active" routerLink="/paises/list">Paises</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link active" routerLink="/usuarios/list">Usuarios</a>
-      </li>
-     </ul>
-   </div>
- </div>
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <img
+        src="../assets/logo-recetasMundiales.png"
+        alt="logo-recetasMundiales"
+        width="90"
+        height="84"
+      />
+      Recetas Mundiales</a
+    >
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a
+            class="nav-link active"
+            aria-current="page"
+            routerLink="/recetas/list"
+            >Recetas</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" routerLink="/culturas/list">Culturas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" routerLink="/ingredientes/list"
+            >Ingredientes</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" routerLink="/paises/list">Paises</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" routerLink="/usuario/list">Usuarios</a>
+        </li>
+      </ul>
+    </div>
+  </div>
 </nav>
 
 <div class="container-fluid" id="principal">
-    <div class="row">
-      <div class="col-md-12">
-        <div>
-          <router-outlet></router-outlet>
-        </div>
+  <div class="row">
+    <div class="col-md-12">
+      <div>
+        <router-outlet></router-outlet>
       </div>
     </div>
+  </div>
 </div>
 <footer class="page-footer">
-    <div class="footer-copyright text-center py-2">
-      Sample proyect -
-      <a routerLink="/recetas/list" id="colorFooterText2"> Recetas Mundiales</a>
-    </div>
+  <div class="footer-copyright text-center py-2">
+    Sample proyect -
+    <a routerLink="/recetas/list" id="colorFooterText2"> Recetas Mundiales</a>
+  </div>
 </footer>

@@ -81,12 +81,12 @@ describe('RecetaListComponent', () => {
    expect(component).toBeTruthy();
  });
 
- it('should have 10 <div.col.mb-2> elements', () => {
-   expect(debug.queryAll(By.css('div.col.mb-2'))).toHaveSize(10)
+ it('should have 10 <div.col-md-2.mb-2> elements', () => {
+   expect(debug.queryAll(By.css('div.col-md-2.mb-2'))).toHaveSize(10)
  });
 
- it('should have 10 <card.p-2> elements', () => {
-   expect(debug.queryAll(By.css('div.card.p-2'))).toHaveSize(10)
+ it('should have 10 <card> elements', () => {
+   expect(debug.queryAll(By.css('div.card'))).toHaveSize(10)
  });
 
  it('should have 10 <img> elements', () => {
@@ -121,12 +121,12 @@ describe('RecetaListComponent', () => {
   });
 });
 
- it('should have 9 <div.col.mb-2> elements and the deleted receta should not exist', () => {
+ it('should have 9 <div.col-md-2.mb-2> elements and the deleted receta should not exist', () => {
    const receta = component.recetas.pop()!;
    fixture.detectChanges();
-   expect(debug.queryAll(By.css('div.col.mb-2'))).toHaveSize(9)
+   expect(debug.queryAll(By.css('div.col-md-2.mb-2'))).toHaveSize(9)
 
-   debug.queryAll(By.css('div.col.mb-2')).forEach((selector, i)=>{
+   debug.queryAll(By.css('div.col-md-2.mb-2')).forEach((selector, i)=>{
      expect(selector.nativeElement.textContent).not.toContain(receta.nombre);
    });
  });
