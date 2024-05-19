@@ -8,19 +8,21 @@ import { Observable } from 'rxjs';
 })
 export class YoutubeService {
   private url: string = 'https://www.googleapis.com/youtube/v3/search';
-  private urlParams = new HttpParams()
-    .set('part', 'snippet')
-    .set('key', 'AIzaSyBHBM2eODbS2nDnvz7uVw_gxKDp831nyxE')
-    .set('topicId', '/m/02wbm')
-    .set('type', 'video')
-    .set('videoEmbeddable', 'true')
-    .set('maxResults', 5);
 
   constructor(private http: HttpClient, private sanitzer: DomSanitizer) {}
 
   getAssociatedVideos(q: string): Observable<any> {
-    this.urlParams.set('q', q);
-    const options = { params: this.urlParams };
+    const urlParams = new HttpParams()
+      .set('part', 'snippet')
+      .set('key', 'AIzaSyBHBM2eODbS2nDnvz7uVw_gxKDp831nyxE')
+      .set('q', q)
+      .set('topicId', '/m/02wbm')
+      .set('type', 'video')
+      .set('videoEmbeddable', 'true')
+      .set('maxResults', 5)
+      .set('relevanceLanguage', 'en')
+      .set('order', 'relevance');
+    const options = { params: urlParams };
     return this.http.get<any>(this.url, options);
   }
 

@@ -9,7 +9,7 @@ import { SafeResourceUrl } from '@angular/platform-browser';
 })
 export class YoutubeComponent implements OnInit {
   videos: any = {};
-  @Input() keyword: string = 'food';
+  @Input() keyword: string = 'recetas faciles caseras';
   error: string = '';
 
   constructor(private youtubeService: YoutubeService) {}

@@ -7,7 +7,7 @@ import { RecetaRoutingModule } from './receta-routing.module';
 import { YoutubeModule } from '../youtube/youtube.module';
 
 @NgModule({
-  imports: [CommonModule, RouterModule, RecetaRoutingModule],
+  imports: [CommonModule, RouterModule, RecetaRoutingModule, YoutubeModule],
   exports: [RecetaListComponent, RecetaDetailComponent],
   declarations: [RecetaListComponent, RecetaDetailComponent],
 })
