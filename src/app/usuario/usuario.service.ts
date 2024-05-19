@@ -21,4 +21,8 @@ export class UsuarioService {
     return this.http.get<UsuarioDetail>(this.apiUrl + "/" + id);
   }
 
+  filterUsuariosByRecipesCount(minRecipes: number): Observable<UsuarioDetail[]> {
+    return this.http.get<UsuarioDetail[]>(this.apiUrl +"/filterByRecipeCount?minRecipes=" + minRecipes);
+  }
+
 }
