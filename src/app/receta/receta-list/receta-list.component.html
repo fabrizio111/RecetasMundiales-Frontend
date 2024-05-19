@@ -6,7 +6,7 @@
             <div class="col-md-2 mb-2" *ngFor="let receta of recetas">
               <div class="card">
                 <img
-                  src="{{ receta.fotos[0]?.url }}"
+                  src="{{ receta.fotos[0].url }}"
                   alt="{{ receta.nombre }}"
                   routerLink="/recetas/{{ receta.id }}"
                   class="card-img-top"
@@ -14,7 +14,7 @@
                 <div class="card-body">
                   <h5 class="card-title">{{ receta.nombre }}</h5>
                   <p class="card-text">
-                    {{ receta.usuario?.login }}<br />{{
+                    {{ receta.usuario.login }}<br />{{
                       receta.calificacionPromedio
                     }}
                   </p>

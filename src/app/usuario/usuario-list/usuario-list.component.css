@@ -6,52 +6,51 @@ img {
 
 /* Estilo para los filtros */
 .filter-container {
-    border: 1px solid #ddd;
-    border-radius: 5px;
-    padding: 15px;
-    background-color: #f9f9f9;
-  }
-  
-  .filter-container .input-group {
-    margin-bottom: 10px;
-  }
-  
-  /* Estilo para los botones */
-  .filter-container .btn {
-    width: 100%;
-  }
-  
-  /* Estilo para los botones de letras */
-  .filter-container .btn-outline-secondary {
-    width: 30px;
-    height: 30px;
-    padding: 0;
-    font-size: 14px;
-    text-align: center;
-  }
-  
-  /* Estilo para la lista de usuarios */
-  .card {
-    transition: transform 0.2s;
-  }
-  
-  .card:hover {
-    transform: scale(1.05);
-  }
-  
-  /* Estilo para la imagen */
-  .card-img-top {
-    height: 200px;
-    object-fit: cover;
-  }
-  
-  /* Estilo para el contenedor principal */
-  .container {
-    max-width: 1200px;
-  }
-  
-  /* Estilo para el detalle del usuario seleccionado */
-  .app-usuario-detail {
-    margin-top: 20px;
-  }
-  
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 15px;
+  background-color: #f9f9f9;
+}
+
+.filter-container .input-group {
+  margin-bottom: 10px;
+}
+
+/* Estilo para los botones */
+.filter-container .btn {
+  width: 100%;
+}
+
+/* Estilo para los botones de letras */
+.filter-container .btn-outline-secondary {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Estilo para la lista de usuarios */
+.card {
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Estilo para la imagen */
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Estilo para el contenedor principal */
+.container {
+  max-width: 1200px;
+}
+
+/* Estilo para el detalle del usuario seleccionado */
+.app-usuario-detail {
+  margin-top: 20px;
+}
