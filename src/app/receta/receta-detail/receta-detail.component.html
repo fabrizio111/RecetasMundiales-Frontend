@@ -1,4 +1,4 @@
-<div class="container-fluid">
+<div class="container-fluid" *ngIf="recetaDetail">
   <div class="row">
     <div class="col-6">
       <div class="thumb">
@@ -80,6 +80,7 @@
       <dl><dt>Proceso de Preparación</dt></dl>
       <div class="text-center mb-3">
         <img
+          *ngIf="recetaDetail.fotos.length > 0"
           src="{{ recetaDetail.fotos[0].url }}"
           class="img-fluid"
           alt="Imágen no disponible"

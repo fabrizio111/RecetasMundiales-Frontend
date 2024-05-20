@@ -20,7 +20,22 @@ export class RecetaDetailComponent implements OnInit {
   getReceta(){
     this.recetaService.getReceta(this.recetaId).subscribe(receta=>{
       this.recetaDetail = receta;
+      this.sortComentarios();
     })
+  }
+
+  private sortComentarios() {
+    if (this.recetaDetail && this.recetaDetail.comentarios) {
+      this.recetaDetail.comentarios.sort((a, b) => {
+        if (a.usuario.login < b.usuario.login) {
+          return -1;
+        } else if (a.usuario.login > b.usuario.login) {
+          return 1;
+        } else {
+          return 0;
+        }
+      });
+    }
   }
 
   ngOnInit() {
