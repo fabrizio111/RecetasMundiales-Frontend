@@ -3,6 +3,9 @@
   <input type="text" [(ngModel)]="searchTerm" placeholder="Buscar cultura..." class="form-control mb-3">
 </div> 
 
+<input type="text" [(ngModel)]="filterTerm" placeholder="Filtrar cultura...">
+<button (click)="filtrarCulturas()">Buscar</button>
+
 <div *ngIf="selected">
   <app-cultura-detail [culturaDetail]="selectedCultura"></app-cultura-detail>
  </div>

@@ -14,6 +14,7 @@ export class CulturaListComponent implements OnInit {
   selected: Boolean = false;
   culturas: Array<CulturaDetail> = [];
   searchTerm: string = '';
+  filterTerm: string = ''; 
 
   constructor(private culturaService: CulturaService) { }
 
@@ -29,6 +30,16 @@ export class CulturaListComponent implements OnInit {
 
   get filteredCulturas(): CulturaDetail[] {
     return this.culturas.filter(cultura => cultura.nombre.toLowerCase().includes(this.searchTerm.toLowerCase()));
+  }
+
+  filtrarCulturas(): void {
+    if (this.filterTerm) {
+      this.culturaService.getCulturasWithFilter(this.filterTerm).subscribe(culturas => {
+        this.culturas = culturas;
+      });
+    } else {
+      this.getCulturas(); // Carga todas si no hay filtro
+    }
   }
 
   ngOnInit() {
