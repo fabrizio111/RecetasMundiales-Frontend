@@ -14,7 +14,7 @@ export class YoutubeService {
   getAssociatedVideos(q: string): Observable<any> {
     const urlParams = new HttpParams()
       .set('part', 'snippet')
-      .set('key', 'AIzaSyBHBM2eODbS2nDnvz7uVw_gxKDp831nyxE')
+      .set('key', 'AIzaSyAInw29dREi277RsOMmTlHmFlxOzyNyGSc')
       .set('q', q)
       .set('topicId', '/m/02wbm')
       .set('type', 'video')
