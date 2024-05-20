@@ -8,12 +8,16 @@ import { PaisDetail } from './pais-detail';
   providedIn: 'root'
 })
 export class PaisService {
-  private apiUrl = environment.baseUrl + 'paises';
+  private apiUrl: string = environment.baseUrl + 'paises';
 
   constructor(private http: HttpClient) { }
 
   getPaises(): Observable<PaisDetail[]> {
     return this.http.get<PaisDetail[]>(this.apiUrl);
+  }
+
+  getPais(id: string): Observable<PaisDetail> {
+    return this.http.get<PaisDetail>(this.apiUrl + "/" + id);
   }
 
 }

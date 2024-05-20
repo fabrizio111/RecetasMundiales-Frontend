@@ -16,7 +16,8 @@ import { RecetaRoutingModule } from './receta/receta-routing.module';
 import { CulturaRoutingModule } from './cultura/cultura-routing.module';
 import { IngredienteRoutingModule } from './ingrediente/ingrediente-routing.module';
 import { UsuarioRoutingModule } from './usuario/usuario-routing.module';
-
+import { PaisRoutingModule } from './pais/pais-routing/pais-routing.module';
+import { YoutubeModule } from './youtube/youtube.module';
 
 @NgModule({
   declarations: [AppComponent],
@@ -32,7 +33,9 @@ import { UsuarioRoutingModule } from './usuario/usuario-routing.module';
     RecetaRoutingModule,
     CulturaRoutingModule,
     IngredienteRoutingModule,
-    UsuarioRoutingModule
+    UsuarioRoutingModule,
+    PaisRoutingModule,
+    YoutubeModule,
   ],
   providers: [provideClientHydration()],
   bootstrap: [AppComponent],

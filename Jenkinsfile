@@ -23,7 +23,6 @@ pipeline {
                    sh '''
                       CYPRESS_INSTALL_BINARY=0 npm install
                       npm i -s
-                      npm i typescript@5.4.2
                       ng build
                    '''
                 }
@@ -35,6 +34,7 @@ pipeline {
              script {
                 docker.image('citools-isis2603:latest').inside('-u root') {
                    sh '''
+                      npm i -s
                       ng test --watch=false --code-coverage true
                       npm run sonar
                    '''
