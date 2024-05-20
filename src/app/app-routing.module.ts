@@ -8,7 +8,7 @@ const routes: Routes = [
   {path: 'recetas', loadChildren: () => import ('./receta/receta.module').then(m=> m.RecetaModule)},
   {path: 'culturas', loadChildren: () => import ('./cultura/cultura.module').then(m=> m.CulturaModule)},
   {path: 'usuarios', loadChildren: () => import ('./usuario/usuario.module').then(m=> m.UsuarioModule)},
-
+  {path: 'paises', loadChildren: () => import ('./pais/pais.module').then(m=> m.PaisModule)},
   {
     path: 'ingredientes',
     loadChildren: () =>
