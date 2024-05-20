@@ -11,6 +11,7 @@ export class PaisListComponent implements OnInit {
   selectedPais!: PaisDetail;
   selected: Boolean = false;
   paises: Array<PaisDetail> = [];
+  filteredPaises: Array<PaisDetail> = [];
   constructor(private paisService: PaisService) { }
 
   onSelected(pais: PaisDetail): void {
@@ -21,7 +22,18 @@ export class PaisListComponent implements OnInit {
   getPaises(): void {
     this.paisService.getPaises().subscribe((paises) => {
       this.paises = paises;
+      this.filteredPaises = paises;
     });
+  }
+
+  filterPaises(searchText: string): void {
+    if (!searchText) {
+      this.filteredPaises = this.paises;
+    } else {
+      this.filteredPaises = this.paises.filter(pais =>
+        pais.nombre.toLowerCase().includes(searchText.toLowerCase())
+      );
+    }
   }
 
   ngOnInit(): void {
