@@ -10,10 +10,23 @@ import { IngredienteDetail } from '../ingrediente-detail';
 })
 export class IngredienteListComponent implements OnInit {
   ingredientes: Array<IngredienteDetail> = [];
+  filteredIngredientes: Array<IngredienteDetail> = [];
   selectedIngrediente!: IngredienteDetail;
   selected: Boolean = false;
 
   constructor(private ingredienteService: IngredienteService) {}
+
+  filterResults(text: string) {
+    this.selected = false;
+    if (!text) {
+      this.filteredIngredientes = this.ingredientes;
+      return;
+    }
+
+    this.filteredIngredientes = this.ingredientes.filter((ingrediente) =>
+      ingrediente?.nombre.toLowerCase().includes(text.toLowerCase())
+    );
+  }
 
   onSelected(ingrediente: IngredienteDetail): void {
     this.selected = true;
@@ -23,6 +36,7 @@ export class IngredienteListComponent implements OnInit {
   getIngredientes(): void {
     this.ingredienteService.getIngredientes().subscribe((ingredientes) => {
       this.ingredientes = ingredientes;
+      this.filteredIngredientes = ingredientes;
     });
   }
 
