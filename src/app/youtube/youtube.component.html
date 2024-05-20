@@ -1,0 +1,19 @@
+<div class="container">
+  <hr />
+  <div class="row row-cols-5">
+    <div class="col" *ngFor="let video of videos.items">
+      <div class="card h-100">
+        <iframe
+          class="embded-responsive-item"
+          [src]="getVideoSource(video.id.videoId)"
+          allowfullscreen
+        ></iframe>
+
+        <div class="card-body">
+          <h5 class="card-title text-truncated">{{ video.snippet.title }}</h5>
+          <p class="card-text">{{ video.snippet.description }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -18,7 +18,7 @@ import { IngredienteRoutingModule } from './ingrediente/ingrediente-routing.modu
 import { UsuarioRoutingModule } from './usuario/usuario-routing.module';
 import { PaisRoutingModule } from './pais/pais-routing/pais-routing.module';
 import { FormsModule } from '@angular/forms';
-
+import { YoutubeModule } from './youtube/youtube.module';
 
 @NgModule({
   declarations: [AppComponent],
@@ -36,7 +36,8 @@ import { FormsModule } from '@angular/forms';
     CulturaRoutingModule,
     IngredienteRoutingModule,
     UsuarioRoutingModule,
-    PaisRoutingModule
+    PaisRoutingModule,
+    YoutubeModule
   ],
   providers: [provideClientHydration()],
   bootstrap: [AppComponent],
