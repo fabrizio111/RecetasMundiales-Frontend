@@ -33,7 +33,7 @@ describe('IngredienteListComponent', () => {
         faker.image.url(),
         []
       );
-      component.ingredientes.push(ingrediente);
+      component.filteredIngredientes.push(ingrediente);
     }
     fixture.detectChanges();
     debug = fixture.debugElement;
@@ -61,27 +61,33 @@ describe('IngredienteListComponent', () => {
 
   it('should have the corresponding src to the ingrediente image and alt to the ingrediente name', () => {
     debug.queryAll(By.css('img')).forEach((img, i) => {
-      expect(img.attributes['src']).toEqual(component.ingredientes[i].urlFoto);
+      expect(img.attributes['src']).toEqual(
+        component.filteredIngredientes[i].urlFoto
+      );
 
-      expect(img.attributes['alt']).toEqual(component.ingredientes[i].nombre);
+      expect(img.attributes['alt']).toEqual(
+        component.filteredIngredientes[i].nombre
+      );
     });
   });
 
   it('should have h5 tag with the ingrediente.nombre', () => {
     debug.queryAll(By.css('h5.card-title')).forEach((h5, i) => {
       expect(h5.nativeElement.textContent).toContain(
-        component.ingredientes[i].nombre
+        component.filteredIngredientes[i].nombre
       );
     });
   });
 
   it('should have 9 <div.col-4.mb-2> elements and the deleted ingrediente should not exist', () => {
-    const book = component.ingredientes.pop()!;
+    const ingrediente = component.filteredIngredientes.pop()!;
     fixture.detectChanges();
     expect(debug.queryAll(By.css('div.col-4.mb-2'))).toHaveSize(9);
 
     debug.queryAll(By.css('div.col-4.mb-2')).forEach((selector, i) => {
-      expect(selector.nativeElement.textContent).not.toContain(book.nombre);
+      expect(selector.nativeElement.textContent).not.toContain(
+        ingrediente.nombre
+      );
     });
   });
 });
