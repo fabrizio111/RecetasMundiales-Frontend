@@ -1,4 +1,4 @@
-<div class="container-fluid">
+<div class="container-fluid" *ngIf="recetas">
   <div class="row">
       <div class="text-center">
         <div class="container-fluid" style="margin-top: 20px">
@@ -6,15 +6,16 @@
             <div class="col-md-2 mb-2" *ngFor="let receta of recetas">
               <div class="card">
                 <img
-                  src="{{ receta.fotos[0]?.url }}"
+                  *ngIf="receta.fotos.length > 0"
+                  src="{{ receta.fotos[0].url }}"
                   alt="{{ receta.nombre }}"
                   routerLink="/recetas/{{ receta.id }}"
                   class="card-img-top"
                 />
                 <div class="card-body">
-                  <h5 class="card-title">{{ receta.nombre }}</h5>
+                  <h5 class="card-title" routerLink="/recetas/{{ receta.id }}">{{ receta.nombre }}</h5>
                   <p class="card-text">
-                    {{ receta.usuario?.login }}<br />{{
+                    {{ receta.usuario.login }}<br />{{
                       receta.calificacionPromedio
                     }}
                   </p>
