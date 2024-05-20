@@ -14,14 +14,15 @@
                 src="{{ recetaDetail.usuario.urlFotoPerfil }}"
                 class="img-fluid"
                 alt="Sin foto de perfil"
-                routerLink="/usuario/{{ recetaDetail.usuario.id }}"
+                routerLink="/usuarios/{{recetaDetail.usuario.id}}"
+
               />
             </div>
           </div>
           <div class="col">
             <p
               class="h3 p-3"
-              routerLink="/usuario/{{ recetaDetail.usuario.id }}"
+              routerLink="/usuarios/{{ recetaDetail.usuario.id }}"
             >
               {{ recetaDetail.usuario.login }}
             </p>
@@ -107,9 +108,10 @@
     >
       <div class="card mb-3" style="width: 15 rem; height: 33 rem">
         <div class="card-body">
+
           <h6
             class="text-primary fw-bold mb-0 text-black"
-            routerLink="/usuario/{{ recetaDetail.usuario.id }}"
+            routerLink="/usuarios/{{ recetaDetail.usuario.id }}"
           >
             {{ comentario.usuario.login }}
           </h6>

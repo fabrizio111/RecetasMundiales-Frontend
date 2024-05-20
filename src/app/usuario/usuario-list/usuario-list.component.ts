@@ -3,33 +3,65 @@ import { UsuarioDetail } from '../usuarioDetail';
 import { UsuarioService } from '../usuario.service';
 
 @Component({
- selector: 'app-usuario-list',
- templateUrl: './usuario-list.component.html',
- styleUrls: ['./usuario-list.component.css']
+  selector: 'app-usuario-list',
+  templateUrl: './usuario-list.component.html',
+  styleUrls: ['./usuario-list.component.css']
 })
 export class UsuarioListComponent implements OnInit {
 
- usuarios: Array<UsuarioDetail> = [];
- selected: Boolean = false;
- selectedUsuario!: UsuarioDetail;
+  usuarios: Array<UsuarioDetail> = [];
+  filtrerUsuarios: Array<UsuarioDetail> = [];
+  selected: Boolean = false;
+  minRecipes: number = 0;
+  selectedUsuario!: UsuarioDetail;
+  login = '';
+  letra = '';
+  abecedario: string[] = 'ABCDEFGHIJKLMNÑOPQRSTUVWXYZ'.split('');
 
- constructor(private usuarioService: UsuarioService) { }
+  constructor(private usuarioService: UsuarioService) { }
 
   ngOnInit() {
     this.getUsuarios();
   }
 
- getUsuarios(): void {
-   this.usuarioService.getUsuarios().subscribe((usuarios) => {
-     this.usuarios = usuarios;
-   });
- }
+  getUsuarios(): void {
+    this.usuarioService.getUsuarios().subscribe((usuarios) => {
+      this.usuarios = usuarios;
+      this.filtrerUsuarios = this.usuarios;
+    });
+  }
 
- onSelected(usuario: UsuarioDetail): void {
-  this.selected = true;
-  this.selectedUsuario = usuario;
+  filterUsuariosByRecipeCount(): void {
+    if (this.minRecipes != 0) {
+      this.usuarioService.filterUsuariosByRecipesCount(this.minRecipes)
+        .subscribe(usuarios => this.filtrerUsuarios = usuarios);
+    } 
+  }
+
+  filterUsuariosByLogin(): void {
+    if (this.login != '') {
+      this.filtrerUsuarios = this.usuarios.filter(usuario => usuario.login.includes(this.login));
+    } else {
+      this.getUsuarios();
+    }
+  }
+
+  filterUsuariosByLetter(letra: string): void {
+    if (letra != '') {
+      this.filtrerUsuarios = this.usuarios.filter(usuario => usuario.login.toLowerCase().startsWith(letra.toLowerCase()));
+    } else {
+      this.getUsuarios();
+    }
+  } 
+
+  onSelected(usuario: UsuarioDetail): void {
+    this.selected = true;
+    this.selectedUsuario = usuario;
+    this.minRecipes = 0;
+    this.login = '';
+    this.letra = '';
+  }
+
 }
 
- 
 
-}
