@@ -1,10 +1,10 @@
-<div class="container-fluid">
+<div class="container-fluid" *ngIf="recetaDetail">
   <div class="row">
     <div class="col-6">
       <div class="thumb">
         <div class="row align-items-center">
           <p class="h1 p-3">{{ recetaDetail.nombre }}</p>
-          <br>
+          <br />
           <div class="col-auto">
             <div
               class="rounded-circle overflow-hidden d-inline-block border border-dark mb-3"
@@ -15,17 +15,25 @@
                 class="img-fluid"
                 alt="Sin foto de perfil"
                 routerLink="/usuarios/{{recetaDetail.usuario.id}}"
+
               />
             </div>
           </div>
           <div class="col">
-            <p class="h3 p-3" routerLink="/usuarios/{{recetaDetail.usuario.id}}">{{ recetaDetail.usuario.login }}</p>
-            <br>
+            <p
+              class="h3 p-3"
+              routerLink="/usuarios/{{ recetaDetail.usuario.id }}"
+            >
+              {{ recetaDetail.usuario.login }}
+            </p>
+            <br />
           </div>
         </div>
         <div class="row align-items-center">
-        <p class="h4 p-3 text-left"><b>Calificación: </b>{{ recetaDetail.calificacionPromedio }}/5</p>
-      </div>
+          <p class="h4 p-3 text-left">
+            <b>Calificación: </b>{{ recetaDetail.calificacionPromedio }}/5
+          </p>
+        </div>
         <div class="row">
           <div
             class="col text-center"
@@ -39,10 +47,12 @@
                 src="{{ cultura.urlFoto }}"
                 class="img-fluid"
                 alt="Imágen no disponible"
-                routerLink="/culturas/{{cultura.id}}"
+                routerLink="/culturas/{{ cultura.id }}"
               />
             </div>
-            <div routerLink="/culturas/{{cultura.id}}">{{ cultura.nombre }}</div>
+            <div routerLink="/culturas/{{ cultura.id }}">
+              {{ cultura.nombre }}
+            </div>
           </div>
         </div>
       </div>
@@ -52,7 +62,7 @@
         class="embed-responsive embed-responsive-16by9"
         style="width: 100%; height: 100%"
       >
-      <br>
+        <br />
         <video
           class="embed-responsive-item"
           controls
@@ -68,8 +78,8 @@
     <div class="col-6">
       <dl><dt>Ingredientes</dt></dl>
       <dd class="caption" *ngFor="let ingrediente of recetaDetail.ingredientes">
-        <a routerLink="/ingredientes/{{ingrediente.id}}">
-        {{ ingrediente.nombre }}
+        <a routerLink="/ingredientes/{{ ingrediente.id }}">
+          {{ ingrediente.nombre }}
         </a>
       </dd>
     </div>
@@ -80,6 +90,7 @@
       <dl><dt>Proceso de Preparación</dt></dl>
       <div class="text-center mb-3">
         <img
+          *ngIf="recetaDetail.fotos.length > 0"
           src="{{ recetaDetail.fotos[0].url }}"
           class="img-fluid"
           alt="Imágen no disponible"
@@ -97,11 +108,18 @@
     >
       <div class="card mb-3" style="width: 15 rem; height: 33 rem">
         <div class="card-body">
-          <h6 class="text-primary fw-bold mb-0 text-black" routerLink="/usuarios/{{recetaDetail.usuario.id}}">
+
+          <h6
+            class="text-primary fw-bold mb-0 text-black"
+            routerLink="/usuarios/{{ recetaDetail.usuario.id }}"
+          >
             {{ comentario.usuario.login }}
           </h6>
           <p>{{ comentario.contenido }}</p>
-          <p class="mb-0"><b>Publicado en:</b> {{ comentario.fechaPublicacion | date: 'dd/MM/yyyy' }}</p>
+          <p class="mb-0">
+            <b>Publicado en:</b>
+            {{ comentario.fechaPublicacion | date : "dd/MM/yyyy" }}
+          </p>
         </div>
       </div>
     </div>

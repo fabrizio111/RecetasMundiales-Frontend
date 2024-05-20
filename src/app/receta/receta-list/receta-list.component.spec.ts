@@ -13,6 +13,7 @@ import { RecetaService } from '../receta.service';
 import { RecetaDetail } from '../recetaDetail';
 import { RecetaListComponent } from './receta-list.component';
 import { RouterTestingModule } from '@angular/router/testing';
+import { FormsModule } from '@angular/forms';
 
 describe('RecetaListComponent', () => {
  let component: RecetaListComponent;
@@ -21,7 +22,7 @@ describe('RecetaListComponent', () => {
 
  beforeEach(async(() => {
    TestBed.configureTestingModule({
-     imports: [HttpClientModule, RouterTestingModule],
+     imports: [HttpClientModule, RouterTestingModule, FormsModule],
      declarations: [ RecetaListComponent ],
      providers: [ RecetaService ]
    })

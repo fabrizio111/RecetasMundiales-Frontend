@@ -11,6 +11,7 @@ import { Cultura } from '../cultura';
 import { CulturaService } from '../cultura.service';
 import { CulturaDetail } from '../cultura-detail';
 import { RouterTestingModule } from '@angular/router/testing';
+import { FormsModule } from '@angular/forms';
 
 describe('CulturaListComponent', () => {
   let component: CulturaListComponent;
@@ -19,7 +20,7 @@ describe('CulturaListComponent', () => {
 
   beforeEach(async(() => {
     TestBed.configureTestingModule({
-      imports: [HttpClientModule, RouterTestingModule],
+      imports: [HttpClientModule, RouterTestingModule, FormsModule],
       declarations: [ CulturaListComponent ],
       providers: [ CulturaService ]
     })
