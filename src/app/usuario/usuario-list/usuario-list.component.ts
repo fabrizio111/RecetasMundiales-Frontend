@@ -32,15 +32,17 @@ export class UsuarioListComponent implements OnInit {
   }
 
   filterUsuariosByRecipeCount(): void {
-    if (this.minRecipes != 0) {
+    if (this.minRecipes != 0 || this.minRecipes<0 ) {
       this.usuarioService.filterUsuariosByRecipesCount(this.minRecipes)
-        .subscribe(usuarios => this.filtrerUsuarios = usuarios);
-    } 
+        .subscribe(usuarios => this.usuarios = usuarios);
+    } else{
+      this.getUsuarios();
+    }
   }
 
   filterUsuariosByLogin(): void {
     if (this.login != '') {
-      this.filtrerUsuarios = this.usuarios.filter(usuario => usuario.login.includes(this.login));
+      this.usuarios = this.filtrerUsuarios.filter(usuario => usuario.login.includes(this.login));
     } else {
       this.getUsuarios();
     }
@@ -48,7 +50,7 @@ export class UsuarioListComponent implements OnInit {
 
   filterUsuariosByLetter(letra: string): void {
     if (letra != '') {
-      this.filtrerUsuarios = this.usuarios.filter(usuario => usuario.login.toLowerCase().startsWith(letra.toLowerCase()));
+      this.usuarios = this.filtrerUsuarios.filter(usuario => usuario.login.toLowerCase().startsWith(letra.toLowerCase()));
     } else {
       this.getUsuarios();
     }
